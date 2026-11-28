@@ -1,0 +1,137 @@
+{
+  "overall": {
+    "shipments": 1000,
+    "spend": 8275966.82,
+    "qty": 2398051,
+    "onTimeRate": 0.797,
+    "avgLead": 11.566,
+    "avgTransit": 9.512
+  },
+  "suppliers": [
+    {
+      "name": "Reliable Metals Corp",
+      "spend": 808324.39,
+      "shipments": 92,
+      "onTimeRate": 0.8043478260869565,
+      "avgLead": 9.934782608695652
+    },
+    {
+      "name": "Global Parts Inc",
+      "spend": 736519.32,
+      "shipments": 82,
+      "onTimeRate": 0.7195121951219512,
+      "avgLead": 13.158536585365853
+    },
+    {
+      "name": "Eastern Components",
+      "spend": 702395.45,
+      "shipments": 69,
+      "onTimeRate": 0.8405797101449275,
+      "avgLead": 11.27536231884058
+    },
+    {
+      "name": "Midwest Industrial",
+      "spend": 700947.74,
+      "shipments": 83,
+      "onTimeRate": 0.8554216867469879,
+      "avgLead": 11.240963855421686
+    },
+    {
+      "name": "Summit Electronics",
+      "spend": 627861.15,
+      "shipments": 60,
+      "onTimeRate": 0.75,
+      "avgLead": 12.666666666666666
+    },
+    {
+      "name": "Pacific Supply Co",
+      "spend": 570727.1,
+      "shipments": 70,
+      "onTimeRate": 0.8714285714285714,
+      "avgLead": 10.514285714285714
+    },
+    {
+      "name": "Harbor Trading Co",
+      "spend": 565945.81,
+      "shipments": 65,
+      "onTimeRate": 0.8153846153846154,
+      "avgLead": 10.169230769230769
+    },
+    {
+      "name": "Valley Fabrication",
+      "spend": 543051.29,
+      "shipments": 67,
+      "onTimeRate": 0.8208955223880597,
+      "avgLead": 9.970149253731343
+    },
+    {
+      "name": "Frontier Chemical Supply",
+      "spend": 537521.36,
+      "shipments": 75,
+      "onTimeRate": 0.8,
+      "avgLead": 11.893333333333333
+    },
+    {
+      "name": "Atlas Manufacturing",
+      "spend": 503792.04,
+      "shipments": 56,
+      "onTimeRate": 0.6607142857142857,
+      "avgLead": 12.892857142857142
+    },
+    {
+      "name": "Premier Raw Materials",
+      "spend": 420769.11,
+      "shipments": 53,
+      "onTimeRate": 0.7547169811320755,
+      "avgLead": 13.415094339622641
+    },
+    {
+      "name": "Continental Distributors",
+      "spend": 398299.26,
+      "shipments": 56,
+      "onTimeRate": 0.8214285714285714,
+      "avgLead": 11.821428571428571
+    },
+    {
+      "name": "Pinnacle Materials",
+      "spend": 388953.09,
+      "shipments": 56,
+      "onTimeRate": 0.8571428571428571,
+      "avgLead": 12.678571428571429
+    },
+    {
+      "name": "Nordic Supply Group",
+      "spend": 386208.65,
+      "shipments": 58,
+      "onTimeRate": 0.7586206896551724,
+      "avgLead": 11.448275862068966
+    },
+    {
+      "name": "Southern Logistics",
+      "spend": 384651.06,
+      "shipments": 58,
+      "onTimeRate": 0.7931034482758621,
+      "avgLead": 11.655172413793103
+    }
+  ],
+  "months": {
+    "count": 24,
+    "first": "2024-01",
+    "last": "2025-12",
+    "firstSpend": 294286.16
+  },
+  "filtered": {
+    "filters": {
+      "year": "2025",
+      "supplier": "Summit Electronics"
+    },
+    "kpi": {
+      "shipments": 28,
+      "spend": 360480.23,
+      "qty": 74459,
+      "onTimeRate": 0.7857142857142857,
+      "avgLead": 13.071428571428571,
+      "avgTransit": 11.0
+    }
+  }
+}

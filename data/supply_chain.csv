@@ -1,0 +1,1001 @@
+Shipment ID,Order Date,Supplier Name,Product Category,Quantity,Total Cost,Ship Date,Delivery Date,Shipping Carrier,Shipping Mode,On-Time Delivery
+SHP-40001,2024-07-06,Frontier Chemical Supply,Chemicals,2968,771.78,2024-07-08,2024-08-21,UPS,Sea,No
+SHP-40002,2025-02-19,Midwest Industrial,Packaging,2059,1960.2,2025-02-22,2025-02-24,UPS,Road,Yes
+SHP-40003,2025-10-26,Summit Electronics,Chemicals,4046,3253.23,2025-10-29,2025-11-16,FedEx,Sea,Yes
+SHP-40004,2024-12-31,Continental Distributors,Machinery,4494,6248.57,2025-01-02,2025-01-09,Local,Road,Yes
+SHP-40005,2024-04-20,Reliable Metals Corp,Automotive Parts,927,6853.79,2024-04-22,2024-04-28,UPS,Road,Yes
+SHP-40006,2024-03-27,Summit Electronics,Electronics,3919,23291.97,2024-03-28,2024-03-30,Local,Road,Yes
+SHP-40007,2024-07-09,Frontier Chemical Supply,Automotive Parts,4192,18586.28,2024-07-10,2024-07-16,UPS,Rail,Yes
+SHP-40008,2025-01-24,Midwest Industrial,Textiles,372,5850.56,2025-01-26,2025-02-07,FedEx,Rail,Yes
+SHP-40009,2025-04-12,Reliable Metals Corp,Machinery,1800,8869.92,2025-04-15,2025-04-25,DHL,Rail,Yes
+SHP-40010,2025-03-19,Frontier Chemical Supply,Raw Materials,1503,8566.53,2025-03-22,2025-03-30,Local,Road,Yes
+SHP-40011,2024-04-27,Atlas Manufacturing,Raw Materials,10,9370.82,2024-04-28,2024-05-05,FedEx,Road,Yes
+SHP-40012,2024-03-25,Global Parts Inc,Automotive Parts,4742,5525.28,2024-03-28,2024-04-05,DHL,Road,Yes
+SHP-40013,2025-04-10,Harbor Trading Co,Electronics,1902,11504.1,2025-04-12,2025-04-14,Local,Air,Yes
+SHP-40014,2024-02-16,Global Parts Inc,Machinery,4431,41281.18,2024-02-18,2024-02-22,FedEx,Road,Yes
+SHP-40015,2025-08-02,Midwest Industrial,Automotive Parts,2425,19097.85,2025-08-03,2025-08-06,DHL,Air,Yes
+SHP-40016,2024-02-12,Southern Logistics,Electronics,136,5835.74,2024-02-15,2024-02-17,Local,Road,Yes
+SHP-40017,2024-07-07,Premier Raw Materials,Raw Materials,3714,4710.9,2024-07-10,2024-07-25,DHL,Sea,Yes
+SHP-40018,2025-03-18,Atlas Manufacturing,Electronics,2708,13095.54,2025-03-20,2025-03-24,Local,Road,Yes
+SHP-40019,2024-07-06,Global Parts Inc,Electronics,1664,1153.65,2024-07-09,2024-07-23,DHL,Sea,Yes
+SHP-40020,2024-03-03,Global Parts Inc,Machinery,4388,44799.1,2024-03-05,2024-03-09,FedEx,Road,Yes
+SHP-40021,2024-09-16,Summit Electronics,Raw Materials,3329,10705.37,2024-09-18,2024-09-25,DHL,Road,Yes
+SHP-40022,2024-08-23,Summit Electronics,Raw Materials,741,7057.45,2024-08-25,2024-08-27,DHL,Air,Yes
+SHP-40023,2025-09-03,Valley Fabrication,Medical Supplies,1893,12774.03,2025-09-05,2025-09-14,FedEx,Road,No
+SHP-40024,2025-10-03,Pacific Supply Co,Automotive Parts,1581,4552.75,2025-10-06,2025-10-10,Local,Air,Yes
+SHP-40025,2025-08-18,Global Parts Inc,Office Supplies,4835,97.93,2025-08-20,2025-09-08,DHL,Sea,Yes
+SHP-40026,2025-08-20,Global Parts Inc,Machinery,2307,45449.71,2025-08-21,2025-08-28,UPS,Road,Yes
+SHP-40027,2025-07-06,Frontier Chemical Supply,Medical Supplies,4207,11475.57,2025-07-07,2025-07-12,DHL,Air,Yes
+SHP-40028,2024-12-19,Pacific Supply Co,Electronics,1641,7802.81,2024-12-22,2024-12-25,DHL,Road,Yes
+SHP-40029,2025-03-23,Atlas Manufacturing,Raw Materials,3371,4039.48,2025-03-24,2025-04-07,FedEx,Rail,No
+SHP-40030,2024-04-06,Pinnacle Materials,Raw Materials,206,9813.28,2024-04-07,2024-05-11,DHL,Sea,No
+SHP-40031,2024-01-30,Premier Raw Materials,Packaging,138,3730.6,2024-02-01,2024-02-05,FedEx,Air,Yes
+SHP-40032,2025-11-03,Reliable Metals Corp,Automotive Parts,934,16520.34,2025-11-04,2025-11-12,DHL,Road,Yes
+SHP-40033,2025-10-14,Summit Electronics,Automotive Parts,4619,18311.02,2025-10-16,2025-10-17,Local,Air,Yes
+SHP-40034,2025-12-17,Nordic Supply Group,Textiles,623,1113.01,2025-12-19,2025-12-27,UPS,Road,Yes
+SHP-40035,2024-10-17,Eastern Components,Raw Materials,4141,11037.69,2024-10-19,2024-10-30,DHL,Rail,Yes
+SHP-40036,2024-02-04,Pacific Supply Co,Packaging,1784,149.59,2024-02-06,2024-02-16,UPS,Rail,Yes
+SHP-40037,2025-03-29,Midwest Industrial,Machinery,37,41672.74,2025-04-01,2025-04-03,DHL,Road,Yes
+SHP-40038,2025-01-24,Eastern Components,Automotive Parts,3663,15574.38,2025-01-27,2025-01-30,FedEx,Road,Yes
+SHP-40039,2024-06-24,Global Parts Inc,Textiles,46,3250.63,2024-06-27,2024-07-04,UPS,Road,Yes
+SHP-40040,2024-02-01,Valley Fabrication,Food Ingredients,528,3007.01,2024-02-02,2024-02-04,Local,Air,Yes
+SHP-40041,2025-01-14,Reliable Metals Corp,Medical Supplies,3013,5848.09,2025-01-15,2025-01-22,FedEx,Road,Yes
+SHP-40042,2024-04-29,Valley Fabrication,Chemicals,2537,6328.52,2024-05-01,2024-05-06,FedEx,Road,Yes
+SHP-40043,2024-07-06,Pinnacle Materials,Electronics,2132,22627.48,2024-07-08,2024-07-18,UPS,Road,No
+SHP-40044,2024-02-04,Eastern Components,Machinery,4707,19745.5,2024-02-06,2024-02-19,Local,Rail,No
+SHP-40045,2024-09-16,Valley Fabrication,Office Supplies,2852,341.18,2024-09-19,2024-10-15,FedEx,Sea,Yes
+SHP-40046,2025-10-07,Midwest Industrial,Machinery,212,13517.97,2025-10-10,2025-10-18,UPS,Rail,Yes
+SHP-40047,2024-04-20,Pacific Supply Co,Chemicals,3503,8414.1,2024-04-22,2024-04-28,DHL,Road,Yes
+SHP-40048,2025-08-20,Midwest Industrial,Raw Materials,1479,12030.4,2025-08-23,2025-09-03,UPS,Rail,Yes
+SHP-40049,2025-08-16,Eastern Components,Chemicals,4176,3146.47,2025-08-18,2025-09-06,UPS,Sea,Yes
+SHP-40050,2024-11-12,Midwest Industrial,Office Supplies,3693,1432.4,2024-11-15,2024-11-19,UPS,Air,Yes
+SHP-40051,2024-12-08,Frontier Chemical Supply,Electronics,4926,7847.13,2024-12-10,2024-12-15,FedEx,Road,Yes
+SHP-40052,2024-12-09,Continental Distributors,Medical Supplies,238,5436.14,2024-12-11,2024-12-17,UPS,Rail,Yes
+SHP-40053,2024-12-13,Continental Distributors,Food Ingredients,1161,1148.58,2024-12-15,2024-12-20,DHL,Air,Yes
+SHP-40054,2024-05-12,Atlas Manufacturing,Machinery,2241,37060.46,2024-05-15,2024-05-19,FedEx,Air,Yes
+SHP-40055,2025-03-29,Summit Electronics,Machinery,4115,33935.94,2025-03-30,2025-04-04,Local,Road,Yes
+SHP-40056,2025-03-26,Pinnacle Materials,Raw Materials,4163,11180.7,2025-03-29,2025-04-06,Local,Road,Yes
+SHP-40057,2025-05-18,Reliable Metals Corp,Automotive Parts,1781,10023.08,2025-05-20,2025-05-30,UPS,Road,No
+SHP-40058,2024-09-07,Pinnacle Materials,Food Ingredients,1976,1811.48,2024-09-10,2024-09-12,UPS,Air,Yes
+SHP-40059,2025-01-11,Southern Logistics,Raw Materials,1382,8671.11,2025-01-12,2025-01-13,UPS,Air,Yes
+SHP-40060,2025-01-10,Atlas Manufacturing,Textiles,1218,5840.08,2025-01-13,2025-01-18,DHL,Air,Yes
+SHP-40061,2024-08-16,Global Parts Inc,Medical Supplies,3878,1635.73,2024-08-17,2024-08-24,DHL,Road,Yes
+SHP-40062,2024-05-20,Harbor Trading Co,Electronics,909,5502.18,2024-05-22,2024-06-09,FedEx,Sea,Yes
+SHP-40063,2024-11-16,Valley Fabrication,Textiles,3941,793.63,2024-11-18,2024-11-24,UPS,Road,Yes
+SHP-40064,2024-01-08,Eastern Components,Medical Supplies,1526,4663.4,2024-01-09,2024-01-11,DHL,Road,Yes
+SHP-40065,2025-04-04,Southern Logistics,Electronics,826,1483.71,2025-04-07,2025-04-21,Local,Rail,No
+SHP-40066,2024-06-03,Harbor Trading Co,Automotive Parts,4297,18194.91,2024-06-05,2024-06-11,FedEx,Road,Yes
+SHP-40067,2024-02-14,Continental Distributors,Machinery,2445,7860.4,2024-02-17,2024-02-27,FedEx,Road,No
+SHP-40068,2024-10-15,Frontier Chemical Supply,Office Supplies,4519,1506.32,2024-10-16,2024-11-17,Local,Sea,No
+SHP-40069,2025-11-06,Harbor Trading Co,Medical Supplies,927,6146.22,2025-11-09,2025-11-16,Local,Road,Yes
+SHP-40070,2024-10-24,Global Parts Inc,Food Ingredients,1789,4653.24,2024-10-27,2024-11-29,FedEx,Sea,No
+SHP-40071,2025-06-08,Reliable Metals Corp,Machinery,4345,31566.82,2025-06-10,2025-06-17,FedEx,Road,Yes
+SHP-40072,2024-12-15,Atlas Manufacturing,Raw Materials,139,4734.22,2024-12-18,2024-12-21,FedEx,Road,Yes
+SHP-40073,2025-01-07,Midwest Industrial,Raw Materials,1071,10488.6,2025-01-09,2025-01-11,DHL,Road,Yes
+SHP-40074,2024-06-18,Premier Raw Materials,Automotive Parts,3764,7929.93,2024-06-21,2024-06-25,UPS,Road,Yes
+SHP-40075,2024-09-24,Pinnacle Materials,Office Supplies,336,2384.87,2024-09-26,2024-10-04,DHL,Road,Yes
+SHP-40076,2024-12-03,Global Parts Inc,Raw Materials,4778,10482.81,2024-12-05,2024-12-11,UPS,Road,Yes
+SHP-40077,2024-05-24,Nordic Supply Group,Chemicals,1116,9561.53,2024-05-27,2024-05-30,UPS,Road,Yes
+SHP-40078,2025-08-06,Harbor Trading Co,Machinery,944,19134.03,2025-08-07,2025-08-15,DHL,Road,Yes
+SHP-40079,2025-08-30,Nordic Supply Group,Textiles,892,4557.12,2025-09-01,2025-09-23,DHL,Sea,Yes
+SHP-40080,2024-11-20,Summit Electronics,Machinery,4153,31424.43,2024-11-23,2024-11-29,DHL,Road,Yes
+SHP-40081,2024-12-26,Continental Distributors,Automotive Parts,2000,19367.65,2024-12-28,2025-01-02,FedEx,Air,Yes
+SHP-40082,2024-10-10,Pinnacle Materials,Electronics,2067,5208.94,2024-10-12,2024-11-14,DHL,Sea,No
+SHP-40083,2024-07-11,Frontier Chemical Supply,Packaging,1661,667.96,2024-07-13,2024-07-15,Local,Road,Yes
+SHP-40084,2025-04-08,Midwest Industrial,Office Supplies,958,1449.41,2025-04-09,2025-04-20,UPS,Rail,Yes
+SHP-40085,2024-01-21,Reliable Metals Corp,Textiles,1694,6629.81,2024-01-22,2024-02-06,UPS,Rail,No
+SHP-40086,2024-10-11,Eastern Components,Medical Supplies,1230,2797.2,2024-10-12,2024-10-21,FedEx,Road,No
+SHP-40087,2025-11-02,Southern Logistics,Chemicals,2272,1672.31,2025-11-04,2025-11-05,FedEx,Air,Yes
+SHP-40088,2025-03-17,Nordic Supply Group,Electronics,2044,15224.23,2025-03-19,2025-03-27,UPS,Road,Yes
+SHP-40089,2025-12-19,Continental Distributors,Chemicals,4352,1620.42,2025-12-20,2025-12-23,DHL,Road,Yes
+SHP-40090,2024-05-13,Premier Raw Materials,Machinery,2236,24095.03,2024-05-16,2024-05-30,UPS,Rail,No
+SHP-40091,2025-05-12,Pacific Supply Co,Office Supplies,4691,457.51,2025-05-13,2025-05-17,UPS,Air,Yes
+SHP-40092,2024-04-15,Nordic Supply Group,Office Supplies,726,1497.38,2024-04-16,2024-04-18,UPS,Road,Yes
+SHP-40093,2025-02-06,Frontier Chemical Supply,Packaging,4385,3478.07,2025-02-07,2025-02-11,Local,Air,Yes
+SHP-40094,2025-04-10,Midwest Industrial,Office Supplies,3963,126.08,2025-04-13,2025-04-21,Local,Road,Yes
+SHP-40095,2025-11-19,Atlas Manufacturing,Food Ingredients,3370,1475.44,2025-11-21,2025-12-01,Local,Road,No
+SHP-40096,2025-02-26,Reliable Metals Corp,Automotive Parts,1095,19600.52,2025-03-01,2025-03-06,UPS,Air,Yes
+SHP-40097,2025-04-17,Global Parts Inc,Food Ingredients,3225,1125.57,2025-04-18,2025-04-25,FedEx,Road,Yes
+SHP-40098,2024-05-09,Pinnacle Materials,Chemicals,1712,9665.63,2024-05-10,2024-05-12,UPS,Road,Yes
+SHP-40099,2025-06-28,Summit Electronics,Chemicals,658,9487.56,2025-06-30,2025-07-05,UPS,Air,Yes
+SHP-40100,2025-03-05,Pacific Supply Co,Raw Materials,2678,9474.86,2025-03-08,2025-03-16,DHL,Rail,Yes
+SHP-40101,2024-11-24,Reliable Metals Corp,Chemicals,3039,610.56,2024-11-25,2024-11-30,DHL,Rail,Yes
+SHP-40102,2025-04-11,Southern Logistics,Office Supplies,896,1208.41,2025-04-14,2025-04-17,FedEx,Road,Yes
+SHP-40103,2024-08-24,Global Parts Inc,Electronics,2305,921.29,2024-08-27,2024-09-06,DHL,Road,No
+SHP-40104,2025-10-05,Summit Electronics,Electronics,4792,22673.92,2025-10-07,2025-10-20,Local,Rail,No
+SHP-40105,2024-12-22,Midwest Industrial,Food Ingredients,2716,612.23,2024-12-24,2024-12-27,Local,Air,Yes
+SHP-40106,2024-09-09,Valley Fabrication,Chemicals,698,1824.36,2024-09-10,2024-09-20,FedEx,Road,No
+SHP-40107,2024-11-14,Continental Distributors,Office Supplies,4062,2434.08,2024-11-17,2024-11-21,DHL,Road,Yes
+SHP-40108,2024-08-08,Global Parts Inc,Medical Supplies,1348,435.67,2024-08-11,2024-08-13,FedEx,Road,Yes
+SHP-40109,2024-08-12,Summit Electronics,Office Supplies,2785,2497.51,2024-08-14,2024-09-06,FedEx,Sea,Yes
+SHP-40110,2024-04-06,Nordic Supply Group,Automotive Parts,1447,7775.95,2024-04-08,2024-04-11,FedEx,Road,Yes
+SHP-40111,2024-04-01,Nordic Supply Group,Food Ingredients,1583,4272.7,2024-04-04,2024-04-08,FedEx,Road,Yes
+SHP-40112,2024-05-15,Midwest Industrial,Chemicals,3003,5169.58,2024-05-17,2024-05-27,DHL,Road,No
+SHP-40113,2025-12-25,Global Parts Inc,Automotive Parts,2156,17275.12,2025-12-28,2026-01-02,Local,Road,Yes
+SHP-40114,2024-06-25,Harbor Trading Co,Chemicals,847,3018.67,2024-06-26,2024-07-02,FedEx,Road,Yes
+SHP-40115,2025-08-11,Southern Logistics,Medical Supplies,2186,4395.49,2025-08-13,2025-08-19,Local,Road,Yes
+SHP-40116,2024-02-01,Reliable Metals Corp,Electronics,4989,9809.52,2024-02-02,2024-02-12,Local,Road,No
+SHP-40117,2024-01-26,Summit Electronics,Chemicals,820,4936.63,2024-01-29,2024-03-02,UPS,Sea,No
+SHP-40118,2024-08-24,Harbor Trading Co,Raw Materials,344,5465.45,2024-08-27,2024-09-17,UPS,Sea,Yes
+SHP-40119,2025-08-11,Frontier Chemical Supply,Raw Materials,3300,3213.92,2025-08-13,2025-08-16,FedEx,Road,Yes
+SHP-40120,2025-11-02,Midwest Industrial,Packaging,4902,955.45,2025-11-03,2025-11-28,Local,Sea,Yes
+SHP-40121,2024-09-02,Global Parts Inc,Machinery,3890,40379.57,2024-09-05,2024-09-18,FedEx,Rail,No
+SHP-40122,2025-12-12,Midwest Industrial,Chemicals,4255,1928.2,2025-12-13,2025-12-15,Local,Road,Yes
+SHP-40123,2025-07-15,Valley Fabrication,Automotive Parts,3493,13818.29,2025-07-18,2025-07-23,UPS,Air,Yes
+SHP-40124,2025-12-16,Southern Logistics,Food Ingredients,1275,4106.39,2025-12-18,2026-01-02,UPS,Rail,No
+SHP-40125,2024-09-15,Pacific Supply Co,Automotive Parts,3689,7448.84,2024-09-18,2024-09-19,FedEx,Air,Yes
+SHP-40126,2025-01-15,Midwest Industrial,Chemicals,484,8021.28,2025-01-17,2025-01-19,FedEx,Road,Yes
+SHP-40127,2025-01-27,Pacific Supply Co,Chemicals,3426,2232.45,2025-01-29,2025-02-07,DHL,Rail,Yes
+SHP-40128,2024-04-30,Pacific Supply Co,Food Ingredients,4819,3186.37,2024-05-03,2024-05-05,DHL,Air,Yes
+SHP-40129,2025-04-18,Midwest Industrial,Electronics,2634,20781.72,2025-04-19,2025-04-21,UPS,Air,Yes
+SHP-40130,2024-01-05,Midwest Industrial,Packaging,2786,1718.05,2024-01-06,2024-01-09,FedEx,Road,Yes
+SHP-40131,2024-11-17,Reliable Metals Corp,Chemicals,245,5867.02,2024-11-19,2024-11-25,FedEx,Road,Yes
+SHP-40132,2024-01-01,Reliable Metals Corp,Food Ingredients,669,541.36,2024-01-03,2024-01-10,DHL,Rail,Yes
+SHP-40133,2024-09-15,Southern Logistics,Office Supplies,1214,2120.69,2024-09-16,2024-09-19,FedEx,Air,Yes
+SHP-40134,2025-02-26,Pacific Supply Co,Food Ingredients,1165,4767.81,2025-02-27,2025-03-26,FedEx,Sea,Yes
+SHP-40135,2024-02-26,Reliable Metals Corp,Raw Materials,120,10073.49,2024-02-29,2024-03-03,Local,Road,Yes
+SHP-40136,2025-09-25,Global Parts Inc,Raw Materials,810,12851.46,2025-09-26,2025-10-06,Local,Rail,Yes
+SHP-40137,2024-09-08,Atlas Manufacturing,Packaging,1357,4143.65,2024-09-10,2024-09-22,UPS,Rail,Yes
+SHP-40138,2025-06-27,Reliable Metals Corp,Raw Materials,2653,11180.09,2025-06-30,2025-07-02,FedEx,Air,Yes
+SHP-40139,2024-02-04,Pacific Supply Co,Textiles,56,3034.07,2024-02-06,2024-02-14,Local,Road,Yes
+SHP-40140,2024-09-01,Premier Raw Materials,Medical Supplies,2743,3245.79,2024-09-04,2024-09-14,DHL,Road,No
+SHP-40141,2024-03-10,Southern Logistics,Packaging,1862,249.19,2024-03-12,2024-03-17,UPS,Road,Yes
+SHP-40142,2024-04-28,Global Parts Inc,Automotive Parts,1610,13398.44,2024-04-29,2024-05-04,Local,Air,Yes
+SHP-40143,2024-06-01,Continental Distributors,Machinery,1105,22261.43,2024-06-04,2024-06-07,Local,Air,Yes
+SHP-40144,2024-09-23,Summit Electronics,Raw Materials,1061,4558.7,2024-09-26,2024-09-30,UPS,Air,Yes
+SHP-40145,2025-01-12,Pinnacle Materials,Chemicals,3766,1047.79,2025-01-13,2025-01-16,FedEx,Road,Yes
+SHP-40146,2025-12-08,Valley Fabrication,Machinery,4376,30306.06,2025-12-10,2025-12-21,FedEx,Rail,Yes
+SHP-40147,2024-10-20,Nordic Supply Group,Chemicals,1610,322.57,2024-10-22,2024-10-30,FedEx,Road,Yes
+SHP-40148,2024-12-17,Harbor Trading Co,Machinery,243,39215.43,2024-12-19,2025-01-02,DHL,Sea,Yes
+SHP-40149,2024-07-26,Atlas Manufacturing,Machinery,4806,33159.49,2024-07-29,2024-08-07,DHL,Road,No
+SHP-40150,2025-08-17,Premier Raw Materials,Packaging,4796,2705.15,2025-08-19,2025-08-23,UPS,Road,Yes
+SHP-40151,2025-06-29,Continental Distributors,Automotive Parts,171,11613.09,2025-06-30,2025-07-03,UPS,Road,Yes
+SHP-40152,2024-06-11,Valley Fabrication,Chemicals,3158,8406.0,2024-06-14,2024-06-19,DHL,Road,Yes
+SHP-40153,2024-10-13,Southern Logistics,Textiles,3358,5582.3,2024-10-15,2024-10-17,FedEx,Air,Yes
+SHP-40154,2024-02-11,Summit Electronics,Electronics,3035,574.05,2024-02-14,2024-02-15,DHL,Air,Yes
+SHP-40155,2025-11-10,Nordic Supply Group,Automotive Parts,4380,6589.94,2025-11-13,2025-11-20,Local,Road,Yes
+SHP-40156,2024-11-27,Frontier Chemical Supply,Food Ingredients,937,2765.81,2024-11-29,2024-12-03,UPS,Air,Yes
+SHP-40157,2024-01-10,Harbor Trading Co,Raw Materials,3477,13416.45,2024-01-12,2024-01-13,Local,Air,Yes
+SHP-40158,2025-09-10,Harbor Trading Co,Electronics,1629,21454.14,2025-09-11,2025-10-03,DHL,Sea,Yes
+SHP-40159,2024-03-12,Frontier Chemical Supply,Machinery,2642,49499.19,2024-03-14,2024-03-28,FedEx,Rail,No
+SHP-40160,2024-10-07,Midwest Industrial,Automotive Parts,1108,18713.1,2024-10-08,2024-10-15,DHL,Rail,Yes
+SHP-40161,2025-09-10,Reliable Metals Corp,Raw Materials,3982,4381.69,2025-09-13,2025-09-15,DHL,Road,Yes
+SHP-40162,2024-01-16,Eastern Components,Food Ingredients,3793,2886.89,2024-01-18,2024-01-28,FedEx,Road,No
+SHP-40163,2024-07-15,Summit Electronics,Automotive Parts,2437,7297.33,2024-07-16,2024-07-21,FedEx,Road,Yes
+SHP-40164,2024-09-03,Reliable Metals Corp,Medical Supplies,2351,1410.96,2024-09-04,2024-09-09,FedEx,Road,Yes
+SHP-40165,2025-02-10,Global Parts Inc,Food Ingredients,666,2723.46,2025-02-11,2025-02-17,UPS,Road,Yes
+SHP-40166,2024-01-25,Midwest Industrial,Office Supplies,359,2495.81,2024-01-27,2024-02-06,DHL,Road,No
+SHP-40167,2024-10-10,Reliable Metals Corp,Automotive Parts,4996,6077.65,2024-10-13,2024-10-22,FedEx,Road,No
+SHP-40168,2025-04-10,Reliable Metals Corp,Packaging,174,2794.23,2025-04-13,2025-04-22,DHL,Road,No
+SHP-40169,2025-12-21,Eastern Components,Raw Materials,2021,6781.91,2025-12-23,2025-12-25,UPS,Air,Yes
+SHP-40170,2024-09-23,Southern Logistics,Raw Materials,2800,1815.21,2024-09-25,2024-09-29,Local,Road,Yes
+SHP-40171,2024-11-07,Reliable Metals Corp,Office Supplies,2279,2333.27,2024-11-09,2024-11-13,FedEx,Air,Yes
+SHP-40172,2024-04-26,Global Parts Inc,Chemicals,4264,2817.94,2024-04-29,2024-05-06,DHL,Road,Yes
+SHP-40173,2024-06-19,Pacific Supply Co,Automotive Parts,227,14759.69,2024-06-22,2024-06-29,DHL,Road,Yes
+SHP-40174,2024-03-27,Pinnacle Materials,Food Ingredients,1399,5030.58,2024-03-30,2024-04-11,FedEx,Rail,Yes
+SHP-40175,2024-04-23,Harbor Trading Co,Office Supplies,3489,456.53,2024-04-25,2024-04-27,UPS,Road,Yes
+SHP-40176,2024-10-10,Valley Fabrication,Machinery,4557,33757.5,2024-10-12,2024-10-15,DHL,Road,Yes
+SHP-40177,2025-08-01,Pacific Supply Co,Packaging,99,2539.1,2025-08-04,2025-08-08,Local,Road,Yes
+SHP-40178,2025-06-30,Atlas Manufacturing,Medical Supplies,3351,10825.98,2025-07-02,2025-08-07,UPS,Sea,No
+SHP-40179,2024-12-31,Atlas Manufacturing,Packaging,4791,4320.01,2025-01-01,2025-01-08,UPS,Road,Yes
+SHP-40180,2024-02-19,Pacific Supply Co,Automotive Parts,4035,18910.12,2024-02-22,2024-03-07,UPS,Rail,No
+SHP-40181,2024-08-28,Frontier Chemical Supply,Automotive Parts,345,7684.71,2024-08-31,2024-09-09,UPS,Road,No
+SHP-40182,2024-04-13,Eastern Components,Textiles,2404,5383.26,2024-04-15,2024-04-23,FedEx,Rail,Yes
+SHP-40183,2025-03-12,Continental Distributors,Chemicals,1849,5861.31,2025-03-13,2025-03-14,DHL,Air,Yes
+SHP-40184,2025-06-28,Atlas Manufacturing,Automotive Parts,2903,4907.52,2025-06-29,2025-07-06,DHL,Road,Yes
+SHP-40185,2025-08-22,Global Parts Inc,Office Supplies,2364,661.49,2025-08-24,2025-09-24,Local,Sea,Yes
+SHP-40186,2024-12-10,Midwest Industrial,Chemicals,2395,8272.48,2024-12-12,2025-01-10,UPS,Sea,Yes
+SHP-40187,2025-12-03,Frontier Chemical Supply,Electronics,1234,716.37,2025-12-04,2025-12-05,FedEx,Air,Yes
+SHP-40188,2025-08-27,Global Parts Inc,Chemicals,4722,871.61,2025-08-28,2025-09-12,DHL,Rail,No
+SHP-40189,2024-03-03,Atlas Manufacturing,Medical Supplies,3326,10122.99,2024-03-04,2024-03-14,FedEx,Rail,Yes
+SHP-40190,2025-02-22,Atlas Manufacturing,Medical Supplies,3660,8540.85,2025-02-25,2025-02-27,UPS,Road,Yes
+SHP-40191,2024-10-11,Reliable Metals Corp,Packaging,3058,4796.16,2024-10-13,2024-10-16,FedEx,Air,Yes
+SHP-40192,2025-11-07,Pacific Supply Co,Office Supplies,1534,1632.78,2025-11-10,2025-12-17,UPS,Sea,No
+SHP-40193,2025-12-13,Frontier Chemical Supply,Food Ingredients,1359,3545.65,2025-12-16,2026-01-04,FedEx,Sea,Yes
+SHP-40194,2025-07-04,Reliable Metals Corp,Office Supplies,2328,1988.75,2025-07-07,2025-07-11,UPS,Air,Yes
+SHP-40195,2025-01-01,Global Parts Inc,Medical Supplies,3240,13642.93,2025-01-02,2025-02-10,Local,Sea,No
+SHP-40196,2025-04-03,Reliable Metals Corp,Packaging,1057,2401.16,2025-04-05,2025-04-10,FedEx,Air,Yes
+SHP-40197,2025-06-27,Eastern Components,Medical Supplies,2007,4448.55,2025-06-30,2025-07-31,FedEx,Sea,Yes
+SHP-40198,2024-07-09,Premier Raw Materials,Machinery,3806,5434.27,2024-07-11,2024-07-16,UPS,Road,Yes
+SHP-40199,2024-02-13,Summit Electronics,Office Supplies,198,611.02,2024-02-15,2024-02-21,DHL,Road,Yes
+SHP-40200,2025-12-05,Reliable Metals Corp,Office Supplies,595,676.55,2025-12-06,2025-12-09,DHL,Air,Yes
+SHP-40201,2024-09-04,Midwest Industrial,Medical Supplies,1394,11229.17,2024-09-07,2024-09-16,DHL,Road,No
+SHP-40202,2025-09-13,Nordic Supply Group,Machinery,3125,6227.86,2025-09-15,2025-09-22,UPS,Rail,Yes
+SHP-40203,2024-11-16,Midwest Industrial,Medical Supplies,2002,3506.01,2024-11-18,2024-11-24,Local,Road,Yes
+SHP-40204,2024-05-25,Eastern Components,Automotive Parts,3163,2203.32,2024-05-26,2024-06-16,UPS,Sea,Yes
+SHP-40205,2025-04-30,Continental Distributors,Food Ingredients,2645,4632.84,2025-05-01,2025-05-03,UPS,Road,Yes
+SHP-40206,2024-05-15,Continental Distributors,Textiles,859,5686.17,2024-05-17,2024-05-22,FedEx,Road,Yes
+SHP-40207,2025-11-06,Global Parts Inc,Office Supplies,1297,1308.78,2025-11-07,2025-11-22,Local,Rail,No
+SHP-40208,2025-06-22,Harbor Trading Co,Machinery,2953,14448.74,2025-06-25,2025-07-15,FedEx,Sea,Yes
+SHP-40209,2024-02-11,Continental Distributors,Textiles,3536,6732.23,2024-02-13,2024-02-24,UPS,Rail,Yes
+SHP-40210,2025-12-03,Global Parts Inc,Chemicals,4765,6430.92,2025-12-05,2025-12-08,FedEx,Air,Yes
+SHP-40211,2025-05-17,Eastern Components,Electronics,1380,21128.06,2025-05-18,2025-06-19,DHL,Sea,No
+SHP-40212,2024-06-28,Reliable Metals Corp,Food Ingredients,3184,4493.63,2024-06-29,2024-07-01,DHL,Road,Yes
+SHP-40213,2024-12-24,Frontier Chemical Supply,Packaging,4463,1642.13,2024-12-25,2024-12-27,Local,Air,Yes
+SHP-40214,2024-01-30,Atlas Manufacturing,Machinery,3527,22514.24,2024-02-02,2024-02-12,UPS,Rail,Yes
+SHP-40215,2025-03-17,Eastern Components,Electronics,3335,21572.93,2025-03-20,2025-03-22,FedEx,Air,Yes
+SHP-40216,2024-08-12,Valley Fabrication,Office Supplies,950,1891.6,2024-08-14,2024-08-23,DHL,Road,No
+SHP-40217,2024-08-07,Southern Logistics,Electronics,2152,1189.21,2024-08-08,2024-08-10,UPS,Road,Yes
+SHP-40218,2025-12-03,Harbor Trading Co,Food Ingredients,4980,4566.08,2025-12-05,2025-12-12,UPS,Road,Yes
+SHP-40219,2024-08-06,Global Parts Inc,Packaging,179,3483.94,2024-08-07,2024-08-15,FedEx,Road,Yes
+SHP-40220,2024-05-19,Atlas Manufacturing,Raw Materials,4619,11864.03,2024-05-22,2024-05-30,FedEx,Road,Yes
+SHP-40221,2024-10-15,Southern Logistics,Raw Materials,711,8121.97,2024-10-18,2024-10-21,DHL,Road,Yes
+SHP-40222,2025-03-21,Pacific Supply Co,Machinery,2917,47107.75,2025-03-24,2025-03-29,Local,Road,Yes
+SHP-40223,2024-02-20,Valley Fabrication,Office Supplies,242,1419.88,2024-02-22,2024-03-03,FedEx,Road,No
+SHP-40224,2025-02-17,Harbor Trading Co,Medical Supplies,900,14847.25,2025-02-19,2025-02-26,DHL,Rail,Yes
+SHP-40225,2024-07-25,Eastern Components,Packaging,2974,2764.91,2024-07-26,2024-07-30,FedEx,Air,Yes
+SHP-40226,2025-11-15,Valley Fabrication,Food Ingredients,2307,4632.26,2025-11-17,2025-11-24,DHL,Road,Yes
+SHP-40227,2025-02-03,Pinnacle Materials,Packaging,3419,645.99,2025-02-05,2025-02-07,UPS,Road,Yes
+SHP-40228,2024-06-18,Pacific Supply Co,Office Supplies,4549,1932.81,2024-06-20,2024-07-18,DHL,Sea,Yes
+SHP-40229,2024-09-27,Harbor Trading Co,Medical Supplies,1248,4301.6,2024-09-30,2024-10-07,FedEx,Road,Yes
+SHP-40230,2025-12-10,Global Parts Inc,Automotive Parts,4435,15905.05,2025-12-12,2025-12-26,UPS,Sea,Yes
+SHP-40231,2024-07-22,Pacific Supply Co,Medical Supplies,4944,6170.06,2024-07-23,2024-07-27,Local,Road,Yes
+SHP-40232,2024-05-27,Global Parts Inc,Food Ingredients,483,5368.04,2024-05-28,2024-06-02,UPS,Air,Yes
+SHP-40233,2024-09-04,Midwest Industrial,Machinery,2788,40028.33,2024-09-06,2024-09-08,UPS,Air,Yes
+SHP-40234,2025-02-06,Premier Raw Materials,Automotive Parts,4442,10168.37,2025-02-09,2025-02-15,FedEx,Road,Yes
+SHP-40235,2025-03-06,Midwest Industrial,Raw Materials,2735,12063.99,2025-03-09,2025-03-10,UPS,Air,Yes
+SHP-40236,2025-06-01,Pacific Supply Co,Medical Supplies,3633,13320.15,2025-06-02,2025-06-09,FedEx,Rail,Yes
+SHP-40237,2025-03-09,Pinnacle Materials,Machinery,1793,26885.97,2025-03-12,2025-03-18,UPS,Road,Yes
+SHP-40238,2025-01-01,Summit Electronics,Chemicals,111,3474.18,2025-01-04,2025-01-07,FedEx,Air,Yes
+SHP-40239,2024-09-27,Midwest Industrial,Electronics,589,544.57,2024-09-28,2024-10-02,FedEx,Road,Yes
+SHP-40240,2025-12-11,Frontier Chemical Supply,Chemicals,3883,2144.57,2025-12-12,2026-01-03,DHL,Sea,Yes
+SHP-40241,2024-02-17,Global Parts Inc,Textiles,641,4314.77,2024-02-20,2024-03-01,Local,Road,No
+SHP-40242,2024-05-22,Reliable Metals Corp,Medical Supplies,1968,5643.62,2024-05-24,2024-05-26,Local,Road,Yes
+SHP-40243,2025-05-22,Nordic Supply Group,Chemicals,758,3989.6,2025-05-23,2025-06-24,Local,Sea,No
+SHP-40244,2025-07-31,Summit Electronics,Automotive Parts,3931,12680.05,2025-08-02,2025-08-07,DHL,Rail,Yes
+SHP-40245,2025-09-15,Frontier Chemical Supply,Food Ingredients,4634,2007.88,2025-09-18,2025-09-28,FedEx,Road,No
+SHP-40246,2025-05-25,Harbor Trading Co,Automotive Parts,1133,4324.8,2025-05-26,2025-06-01,UPS,Rail,Yes
+SHP-40247,2024-10-21,Pinnacle Materials,Medical Supplies,645,4317.83,2024-10-22,2024-12-01,Local,Sea,No
+SHP-40248,2024-08-04,Summit Electronics,Food Ingredients,4798,3866.05,2024-08-06,2024-08-16,DHL,Road,No
+SHP-40249,2025-01-19,Midwest Industrial,Textiles,617,957.88,2025-01-20,2025-01-30,UPS,Road,No
+SHP-40250,2025-12-13,Summit Electronics,Raw Materials,2288,11528.69,2025-12-16,2025-12-22,DHL,Road,Yes
+SHP-40251,2024-01-15,Harbor Trading Co,Packaging,4612,728.35,2024-01-16,2024-01-26,FedEx,Road,No
+SHP-40252,2024-12-03,Valley Fabrication,Textiles,4546,665.86,2024-12-05,2024-12-11,Local,Rail,Yes
+SHP-40253,2024-01-24,Continental Distributors,Automotive Parts,980,17304.01,2024-01-25,2024-01-27,UPS,Air,Yes
+SHP-40254,2025-08-23,Reliable Metals Corp,Textiles,811,2833.33,2025-08-24,2025-10-01,FedEx,Sea,No
+SHP-40255,2025-05-13,Premier Raw Materials,Food Ingredients,3252,340.66,2025-05-15,2025-05-22,FedEx,Rail,Yes
+SHP-40256,2024-04-19,Frontier Chemical Supply,Medical Supplies,2202,4290.95,2024-04-22,2024-04-30,DHL,Road,Yes
+SHP-40257,2025-01-21,Continental Distributors,Office Supplies,1199,2231.13,2025-01-23,2025-01-27,UPS,Air,Yes
+SHP-40258,2025-01-06,Valley Fabrication,Medical Supplies,3980,2299.13,2025-01-09,2025-01-19,DHL,Rail,Yes
+SHP-40259,2025-11-25,Valley Fabrication,Automotive Parts,3502,5874.45,2025-11-28,2025-12-04,UPS,Rail,Yes
+SHP-40260,2025-09-02,Harbor Trading Co,Medical Supplies,76,8574.08,2025-09-04,2025-09-14,DHL,Road,No
+SHP-40261,2025-04-20,Pacific Supply Co,Packaging,4773,2444.48,2025-04-22,2025-05-05,UPS,Rail,No
+SHP-40262,2024-08-30,Premier Raw Materials,Electronics,2738,23675.12,2024-08-31,2024-09-03,Local,Air,Yes
+SHP-40263,2025-04-06,Valley Fabrication,Packaging,4526,2772.83,2025-04-07,2025-04-10,UPS,Air,Yes
+SHP-40264,2024-07-23,Harbor Trading Co,Office Supplies,3944,1436.13,2024-07-26,2024-08-04,Local,Road,No
+SHP-40265,2025-11-17,Eastern Components,Machinery,1170,46017.38,2025-11-19,2025-11-23,FedEx,Road,Yes
+SHP-40266,2025-01-09,Midwest Industrial,Medical Supplies,1405,1251.27,2025-01-12,2025-01-20,UPS,Road,Yes
+SHP-40267,2024-01-20,Reliable Metals Corp,Electronics,271,12392.31,2024-01-22,2024-02-01,DHL,Road,No
+SHP-40268,2025-07-16,Frontier Chemical Supply,Packaging,1834,4218.99,2025-07-17,2025-07-20,Local,Road,Yes
+SHP-40269,2024-12-26,Frontier Chemical Supply,Food Ingredients,3215,5159.92,2024-12-27,2025-01-06,UPS,Rail,Yes
+SHP-40270,2024-04-24,Harbor Trading Co,Machinery,4347,37685.37,2024-04-25,2024-04-29,FedEx,Road,Yes
+SHP-40271,2024-06-18,Valley Fabrication,Automotive Parts,946,14562.37,2024-06-21,2024-06-25,FedEx,Road,Yes
+SHP-40272,2025-06-18,Summit Electronics,Electronics,3204,18987.83,2025-06-21,2025-06-26,UPS,Road,Yes
+SHP-40273,2024-03-05,Summit Electronics,Medical Supplies,2077,11803.05,2024-03-07,2024-03-13,DHL,Road,Yes
+SHP-40274,2024-06-19,Frontier Chemical Supply,Office Supplies,4604,234.34,2024-06-22,2024-06-26,UPS,Air,Yes
+SHP-40275,2024-10-11,Midwest Industrial,Machinery,2088,4075.25,2024-10-14,2024-10-18,UPS,Road,Yes
+SHP-40276,2025-08-08,Southern Logistics,Food Ingredients,1987,3537.67,2025-08-11,2025-08-15,Local,Road,Yes
+SHP-40277,2024-07-15,Valley Fabrication,Packaging,3692,1109.09,2024-07-16,2024-07-21,FedEx,Air,Yes
+SHP-40278,2025-07-08,Midwest Industrial,Chemicals,744,395.28,2025-07-11,2025-07-15,Local,Road,Yes
+SHP-40279,2024-01-17,Global Parts Inc,Food Ingredients,791,5592.64,2024-01-20,2024-01-23,DHL,Air,Yes
+SHP-40280,2025-05-15,Continental Distributors,Food Ingredients,2679,4812.1,2025-05-17,2025-05-19,DHL,Road,Yes
+SHP-40281,2024-06-05,Summit Electronics,Food Ingredients,2279,3909.19,2024-06-07,2024-06-12,UPS,Road,Yes
+SHP-40282,2025-05-01,Atlas Manufacturing,Textiles,4607,1686.77,2025-05-03,2025-05-17,UPS,Rail,No
+SHP-40283,2025-09-03,Harbor Trading Co,Medical Supplies,224,14907.3,2025-09-05,2025-09-08,DHL,Air,Yes
+SHP-40284,2024-10-08,Reliable Metals Corp,Medical Supplies,391,5467.5,2024-10-09,2024-10-14,UPS,Air,Yes
+SHP-40285,2024-09-11,Summit Electronics,Raw Materials,2388,8062.3,2024-09-12,2024-09-17,FedEx,Road,Yes
+SHP-40286,2024-01-19,Pacific Supply Co,Raw Materials,3818,5098.35,2024-01-21,2024-01-24,UPS,Road,Yes
+SHP-40287,2025-05-03,Continental Distributors,Raw Materials,4693,5552.01,2025-05-06,2025-05-21,UPS,Rail,No
+SHP-40288,2025-03-19,Global Parts Inc,Food Ingredients,1647,4282.38,2025-03-22,2025-04-04,DHL,Rail,No
+SHP-40289,2025-12-27,Pacific Supply Co,Raw Materials,2526,7798.73,2025-12-30,2026-01-06,UPS,Road,Yes
+SHP-40290,2025-03-18,Valley Fabrication,Textiles,3929,4607.52,2025-03-20,2025-03-23,Local,Road,Yes
+SHP-40291,2024-10-24,Continental Distributors,Medical Supplies,3785,1296.1,2024-10-26,2024-10-28,UPS,Road,Yes
+SHP-40292,2024-11-28,Premier Raw Materials,Office Supplies,4287,2435.46,2024-11-30,2025-01-03,UPS,Sea,No
+SHP-40293,2025-02-21,Premier Raw Materials,Raw Materials,4381,14560.11,2025-02-23,2025-03-03,FedEx,Road,Yes
+SHP-40294,2025-12-01,Southern Logistics,Chemicals,1782,2916.02,2025-12-04,2026-01-16,Local,Sea,No
+SHP-40295,2024-03-07,Midwest Industrial,Electronics,224,22257.51,2024-03-10,2024-03-15,FedEx,Road,Yes
+SHP-40296,2025-06-02,Southern Logistics,Automotive Parts,811,13280.3,2025-06-05,2025-06-09,FedEx,Road,Yes
+SHP-40297,2024-03-23,Nordic Supply Group,Food Ingredients,3128,4326.36,2024-03-24,2024-03-28,UPS,Air,Yes
+SHP-40298,2024-12-22,Southern Logistics,Automotive Parts,2470,11414.16,2024-12-24,2024-12-28,Local,Air,Yes
+SHP-40299,2025-01-25,Southern Logistics,Food Ingredients,2645,937.97,2025-01-28,2025-02-02,UPS,Road,Yes
+SHP-40300,2024-08-01,Pacific Supply Co,Raw Materials,865,3141.27,2024-08-04,2024-08-07,UPS,Road,Yes
+SHP-40301,2024-03-15,Frontier Chemical Supply,Medical Supplies,370,2884.32,2024-03-18,2024-03-21,UPS,Air,Yes
+SHP-40302,2024-05-22,Eastern Components,Automotive Parts,3865,11060.61,2024-05-25,2024-06-08,DHL,Rail,No
+SHP-40303,2024-04-14,Southern Logistics,Food Ingredients,472,3438.68,2024-04-16,2024-04-18,FedEx,Road,Yes
+SHP-40304,2025-06-18,Frontier Chemical Supply,Chemicals,4963,9383.83,2025-06-21,2025-06-29,FedEx,Rail,Yes
+SHP-40305,2025-10-27,Valley Fabrication,Textiles,2676,4660.18,2025-10-30,2025-11-09,DHL,Road,No
+SHP-40306,2024-02-19,Global Parts Inc,Electronics,3683,21919.61,2024-02-22,2024-04-01,Local,Sea,No
+SHP-40307,2025-07-25,Pacific Supply Co,Raw Materials,4302,2835.56,2025-07-27,2025-07-30,UPS,Road,Yes
+SHP-40308,2025-06-01,Reliable Metals Corp,Medical Supplies,2500,3629.58,2025-06-04,2025-06-14,UPS,Road,No
+SHP-40309,2024-09-13,Frontier Chemical Supply,Machinery,4862,40373.94,2024-09-15,2024-09-17,FedEx,Air,Yes
+SHP-40310,2024-08-18,Pacific Supply Co,Electronics,475,17087.99,2024-08-21,2024-08-23,DHL,Road,Yes
+SHP-40311,2025-10-03,Atlas Manufacturing,Office Supplies,1818,1997.63,2025-10-04,2025-10-14,UPS,Road,No
+SHP-40312,2024-01-17,Continental Distributors,Office Supplies,3496,1454.32,2024-01-19,2024-01-21,DHL,Air,Yes
+SHP-40313,2024-03-06,Summit Electronics,Chemicals,3315,1889.76,2024-03-07,2024-04-13,FedEx,Sea,No
+SHP-40314,2025-10-09,Pacific Supply Co,Textiles,1093,3995.92,2025-10-11,2025-10-13,UPS,Road,Yes
+SHP-40315,2024-03-23,Reliable Metals Corp,Automotive Parts,4916,17114.71,2024-03-24,2024-03-28,DHL,Road,Yes
+SHP-40316,2025-01-25,Nordic Supply Group,Automotive Parts,4963,4852.57,2025-01-26,2025-01-28,DHL,Road,Yes
+SHP-40317,2025-12-07,Reliable Metals Corp,Chemicals,1082,11457.91,2025-12-10,2025-12-15,UPS,Air,Yes
+SHP-40318,2025-12-24,Continental Distributors,Automotive Parts,3522,13692.03,2025-12-25,2025-12-28,Local,Road,Yes
+SHP-40319,2024-09-17,Frontier Chemical Supply,Raw Materials,679,3773.3,2024-09-20,2024-11-01,DHL,Sea,No
+SHP-40320,2025-11-18,Continental Distributors,Medical Supplies,3632,13924.43,2025-11-20,2025-11-24,DHL,Air,Yes
+SHP-40321,2024-12-10,Reliable Metals Corp,Machinery,2605,48778.97,2024-12-13,2025-01-09,FedEx,Sea,Yes
+SHP-40322,2025-02-21,Atlas Manufacturing,Food Ingredients,64,1805.04,2025-02-24,2025-03-10,FedEx,Rail,No
+SHP-40323,2025-06-26,Harbor Trading Co,Food Ingredients,4329,3867.18,2025-06-28,2025-06-29,UPS,Air,Yes
+SHP-40324,2024-11-12,Continental Distributors,Automotive Parts,3343,10420.69,2024-11-13,2024-11-14,FedEx,Air,Yes
+SHP-40325,2025-10-05,Harbor Trading Co,Electronics,2245,21261.82,2025-10-08,2025-10-18,UPS,Road,No
+SHP-40326,2025-11-06,Eastern Components,Raw Materials,2215,14959.89,2025-11-09,2025-11-19,UPS,Road,No
+SHP-40327,2024-01-13,Frontier Chemical Supply,Textiles,4315,2845.48,2024-01-16,2024-01-29,FedEx,Rail,No
+SHP-40328,2025-02-26,Midwest Industrial,Raw Materials,1583,14527.89,2025-02-28,2025-03-10,FedEx,Road,No
+SHP-40329,2025-09-08,Nordic Supply Group,Raw Materials,1916,978.37,2025-09-10,2025-09-20,UPS,Road,No
+SHP-40330,2025-11-13,Summit Electronics,Machinery,4943,30890.42,2025-11-15,2025-12-15,UPS,Sea,Yes
+SHP-40331,2025-02-02,Valley Fabrication,Machinery,191,27413.05,2025-02-05,2025-02-10,FedEx,Road,Yes
+SHP-40332,2024-01-11,Continental Distributors,Machinery,787,16510.47,2024-01-14,2024-01-25,Local,Rail,Yes
+SHP-40333,2024-11-03,Global Parts Inc,Medical Supplies,4573,6134.69,2024-11-04,2024-11-10,Local,Road,Yes
+SHP-40334,2025-03-23,Pacific Supply Co,Chemicals,4011,3342.32,2025-03-26,2025-03-31,FedEx,Road,Yes
+SHP-40335,2025-04-04,Continental Distributors,Textiles,777,5519.19,2025-04-05,2025-04-15,UPS,Road,No
+SHP-40336,2025-07-13,Midwest Industrial,Machinery,1431,15312.65,2025-07-14,2025-07-21,FedEx,Rail,Yes
+SHP-40337,2025-09-04,Southern Logistics,Machinery,1402,32890.16,2025-09-05,2025-09-07,UPS,Air,Yes
+SHP-40338,2025-10-14,Nordic Supply Group,Automotive Parts,1519,10832.41,2025-10-17,2025-11-01,UPS,Rail,No
+SHP-40339,2024-01-18,Reliable Metals Corp,Chemicals,1106,3376.8,2024-01-19,2024-01-21,FedEx,Road,Yes
+SHP-40340,2024-07-15,Nordic Supply Group,Food Ingredients,88,4462.66,2024-07-16,2024-07-31,UPS,Rail,No
+SHP-40341,2024-12-19,Eastern Components,Medical Supplies,1776,14357.57,2024-12-22,2024-12-25,FedEx,Road,Yes
+SHP-40342,2025-10-29,Frontier Chemical Supply,Packaging,1013,3380.36,2025-11-01,2025-11-08,UPS,Road,Yes
+SHP-40343,2025-07-25,Midwest Industrial,Office Supplies,2781,2848.21,2025-07-26,2025-08-09,DHL,Sea,Yes
+SHP-40344,2024-11-11,Reliable Metals Corp,Office Supplies,1877,2614.46,2024-11-12,2024-11-25,DHL,Rail,No
+SHP-40345,2025-10-15,Valley Fabrication,Medical Supplies,1540,4919.86,2025-10-18,2025-10-20,FedEx,Air,Yes
+SHP-40346,2024-05-20,Valley Fabrication,Office Supplies,4688,177.05,2024-05-23,2024-06-01,UPS,Rail,Yes
+SHP-40347,2025-09-07,Pinnacle Materials,Office Supplies,3913,490.87,2025-09-09,2025-09-12,UPS,Road,Yes
+SHP-40348,2024-08-16,Eastern Components,Medical Supplies,3075,4072.94,2024-08-17,2024-08-21,FedEx,Air,Yes
+SHP-40349,2025-07-18,Global Parts Inc,Electronics,1086,1625.67,2025-07-21,2025-07-25,FedEx,Road,Yes
+SHP-40350,2024-11-18,Summit Electronics,Textiles,1566,2746.02,2024-11-21,2024-11-29,Local,Rail,Yes
+SHP-40351,2025-12-03,Harbor Trading Co,Office Supplies,814,1924.55,2025-12-04,2025-12-07,DHL,Road,Yes
+SHP-40352,2024-06-23,Global Parts Inc,Food Ingredients,778,5410.84,2024-06-24,2024-06-30,DHL,Rail,Yes
+SHP-40353,2024-07-17,Valley Fabrication,Chemicals,1221,11963.91,2024-07-18,2024-07-23,UPS,Road,Yes
+SHP-40354,2025-11-25,Frontier Chemical Supply,Electronics,1604,529.69,2025-11-27,2025-12-03,Local,Road,Yes
+SHP-40355,2025-11-09,Eastern Components,Food Ingredients,4962,2731.58,2025-11-12,2025-11-14,UPS,Air,Yes
+SHP-40356,2024-11-18,Valley Fabrication,Chemicals,2818,4461.52,2024-11-21,2024-11-23,UPS,Air,Yes
+SHP-40357,2024-03-09,Global Parts Inc,Automotive Parts,926,5031.09,2024-03-12,2024-03-19,UPS,Road,Yes
+SHP-40358,2025-07-02,Reliable Metals Corp,Electronics,2269,9018.8,2025-07-05,2025-07-12,FedEx,Road,Yes
+SHP-40359,2024-05-02,Premier Raw Materials,Raw Materials,142,7071.15,2024-05-05,2024-06-03,UPS,Sea,Yes
+SHP-40360,2025-02-05,Valley Fabrication,Packaging,2488,3956.52,2025-02-08,2025-02-17,DHL,Road,No
+SHP-40361,2024-04-07,Reliable Metals Corp,Chemicals,2404,930.19,2024-04-09,2024-04-13,FedEx,Road,Yes
+SHP-40362,2024-01-09,Pinnacle Materials,Office Supplies,4960,2527.77,2024-01-10,2024-01-15,Local,Road,Yes
+SHP-40363,2024-03-31,Summit Electronics,Electronics,475,7756.68,2024-04-02,2024-04-09,UPS,Rail,Yes
+SHP-40364,2024-12-31,Pinnacle Materials,Food Ingredients,3607,3468.11,2025-01-01,2025-01-06,FedEx,Rail,Yes
+SHP-40365,2025-06-09,Eastern Components,Machinery,78,47280.88,2025-06-12,2025-06-14,DHL,Air,Yes
+SHP-40366,2024-09-19,Nordic Supply Group,Textiles,228,5953.33,2024-09-21,2024-09-23,FedEx,Road,Yes
+SHP-40367,2024-03-15,Premier Raw Materials,Office Supplies,1992,1072.43,2024-03-17,2024-03-22,DHL,Road,Yes
+SHP-40368,2025-06-01,Summit Electronics,Chemicals,3046,7786.9,2025-06-03,2025-06-17,UPS,Rail,No
+SHP-40369,2025-05-16,Pinnacle Materials,Medical Supplies,1354,7569.6,2025-05-17,2025-05-25,FedEx,Road,Yes
+SHP-40370,2024-03-19,Continental Distributors,Raw Materials,1755,2859.96,2024-03-21,2024-03-29,FedEx,Rail,Yes
+SHP-40371,2024-10-21,Valley Fabrication,Electronics,944,6175.1,2024-10-22,2024-10-29,Local,Road,Yes
+SHP-40372,2025-02-19,Summit Electronics,Medical Supplies,3800,12888.89,2025-02-22,2025-02-24,FedEx,Air,Yes
+SHP-40373,2025-08-17,Midwest Industrial,Raw Materials,3430,8275.3,2025-08-19,2025-08-29,UPS,Road,No
+SHP-40374,2025-02-10,Frontier Chemical Supply,Office Supplies,629,544.41,2025-02-13,2025-02-23,FedEx,Road,No
+SHP-40375,2025-11-12,Nordic Supply Group,Machinery,3754,46117.77,2025-11-15,2025-11-19,FedEx,Road,Yes
+SHP-40376,2025-03-29,Atlas Manufacturing,Machinery,3135,2261.17,2025-04-01,2025-04-10,DHL,Road,No
+SHP-40377,2024-10-12,Pinnacle Materials,Automotive Parts,1397,4747.26,2024-10-13,2024-10-16,FedEx,Road,Yes
+SHP-40378,2025-09-10,Eastern Components,Automotive Parts,2207,4706.48,2025-09-13,2025-09-20,UPS,Road,Yes
+SHP-40379,2025-05-01,Eastern Components,Chemicals,4666,3070.27,2025-05-04,2025-05-05,DHL,Air,Yes
+SHP-40380,2025-11-24,Premier Raw Materials,Machinery,1455,12385.86,2025-11-27,2025-12-04,UPS,Road,Yes
+SHP-40381,2025-10-31,Reliable Metals Corp,Textiles,4319,2055.68,2025-11-02,2025-11-06,UPS,Road,Yes
+SHP-40382,2024-02-09,Eastern Components,Automotive Parts,4663,10001.27,2024-02-10,2024-02-13,UPS,Road,Yes
+SHP-40383,2025-03-12,Summit Electronics,Chemicals,3239,7781.57,2025-03-15,2025-03-21,FedEx,Road,Yes
+SHP-40384,2025-04-25,Frontier Chemical Supply,Electronics,3878,23134.0,2025-04-27,2025-04-30,UPS,Air,Yes
+SHP-40385,2024-06-09,Harbor Trading Co,Electronics,2289,5896.35,2024-06-12,2024-07-24,DHL,Sea,No
+SHP-40386,2024-12-26,Reliable Metals Corp,Packaging,4118,4282.41,2024-12-29,2025-01-06,FedEx,Road,Yes
+SHP-40387,2024-02-28,Nordic Supply Group,Food Ingredients,287,2316.43,2024-03-01,2024-03-05,DHL,Road,Yes
+SHP-40388,2024-12-16,Nordic Supply Group,Chemicals,2754,8058.31,2024-12-17,2024-12-21,UPS,Road,Yes
+SHP-40389,2024-12-23,Premier Raw Materials,Chemicals,3376,2818.09,2024-12-25,2025-01-03,DHL,Road,No
+SHP-40390,2024-10-31,Frontier Chemical Supply,Automotive Parts,2750,1926.16,2024-11-03,2024-11-27,UPS,Sea,Yes
+SHP-40391,2025-05-14,Eastern Components,Raw Materials,2008,6774.51,2025-05-15,2025-05-20,UPS,Road,Yes
+SHP-40392,2025-09-27,Pacific Supply Co,Office Supplies,457,928.77,2025-09-29,2025-10-15,UPS,Sea,Yes
+SHP-40393,2025-12-29,Valley Fabrication,Chemicals,1122,1631.68,2025-12-31,2026-01-06,FedEx,Rail,Yes
+SHP-40394,2025-02-25,Global Parts Inc,Textiles,2477,6757.89,2025-02-26,2025-03-07,UPS,Road,No
+SHP-40395,2025-12-16,Pacific Supply Co,Medical Supplies,3345,14725.75,2025-12-18,2025-12-23,FedEx,Road,Yes
+SHP-40396,2024-04-17,Continental Distributors,Automotive Parts,3302,10440.52,2024-04-20,2024-04-30,UPS,Rail,Yes
+SHP-40397,2025-01-23,Midwest Industrial,Medical Supplies,3973,11314.14,2025-01-25,2025-02-02,FedEx,Road,Yes
+SHP-40398,2024-09-03,Atlas Manufacturing,Office Supplies,3011,2983.04,2024-09-05,2024-09-17,UPS,Rail,Yes
+SHP-40399,2025-09-25,Reliable Metals Corp,Raw Materials,2765,14553.87,2025-09-28,2025-10-01,FedEx,Air,Yes
+SHP-40400,2025-01-07,Reliable Metals Corp,Medical Supplies,3485,8704.72,2025-01-10,2025-01-18,UPS,Road,Yes
+SHP-40401,2025-07-29,Pacific Supply Co,Electronics,4771,10553.1,2025-07-30,2025-07-31,DHL,Air,Yes
+SHP-40402,2024-08-14,Reliable Metals Corp,Chemicals,4367,5816.52,2024-08-15,2024-08-21,UPS,Road,Yes
+SHP-40403,2024-09-15,Midwest Industrial,Electronics,2046,10505.98,2024-09-16,2024-09-18,UPS,Road,Yes
+SHP-40404,2024-01-17,Nordic Supply Group,Food Ingredients,2172,5499.75,2024-01-19,2024-02-12,FedEx,Sea,Yes
+SHP-40405,2024-07-05,Valley Fabrication,Raw Materials,4237,6867.06,2024-07-08,2024-07-18,FedEx,Road,No
+SHP-40406,2025-05-24,Reliable Metals Corp,Textiles,166,596.22,2025-05-26,2025-06-05,UPS,Road,No
+SHP-40407,2025-11-02,Midwest Industrial,Food Ingredients,829,2080.83,2025-11-04,2025-11-11,UPS,Rail,Yes
+SHP-40408,2025-09-28,Southern Logistics,Machinery,3304,37497.84,2025-09-29,2025-10-06,DHL,Road,Yes
+SHP-40409,2024-09-12,Frontier Chemical Supply,Machinery,3976,5475.09,2024-09-15,2024-09-16,FedEx,Air,Yes
+SHP-40410,2025-08-15,Midwest Industrial,Packaging,4253,1435.25,2025-08-17,2025-08-21,FedEx,Road,Yes
+SHP-40411,2025-09-22,Reliable Metals Corp,Textiles,1915,2867.73,2025-09-23,2025-09-28,UPS,Road,Yes
+SHP-40412,2025-01-03,Valley Fabrication,Food Ingredients,3787,5185.06,2025-01-06,2025-01-12,UPS,Road,Yes
+SHP-40413,2025-08-18,Premier Raw Materials,Machinery,612,25732.91,2025-08-20,2025-09-03,FedEx,Rail,No
+SHP-40414,2024-11-29,Midwest Industrial,Automotive Parts,4629,10221.53,2024-11-30,2024-12-06,UPS,Road,Yes
+SHP-40415,2024-07-10,Global Parts Inc,Medical Supplies,4614,7450.81,2024-07-11,2024-07-20,FedEx,Road,No
+SHP-40416,2024-11-18,Global Parts Inc,Food Ingredients,1966,3775.95,2024-11-20,2024-12-21,DHL,Sea,Yes
+SHP-40417,2025-04-23,Nordic Supply Group,Automotive Parts,3878,1759.76,2025-04-24,2025-04-25,UPS,Air,Yes
+SHP-40418,2024-04-19,Pinnacle Materials,Medical Supplies,4501,6833.15,2024-04-20,2024-05-07,DHL,Sea,Yes
+SHP-40419,2024-11-20,Pacific Supply Co,Machinery,4636,35459.05,2024-11-23,2024-12-02,UPS,Rail,Yes
+SHP-40420,2025-10-02,Premier Raw Materials,Packaging,2642,1531.31,2025-10-04,2025-10-14,UPS,Road,No
+SHP-40421,2024-03-24,Frontier Chemical Supply,Medical Supplies,2956,14610.76,2024-03-26,2024-04-17,UPS,Sea,Yes
+SHP-40422,2024-09-14,Global Parts Inc,Raw Materials,2043,9332.68,2024-09-16,2024-09-18,FedEx,Air,Yes
+SHP-40423,2024-03-16,Atlas Manufacturing,Office Supplies,276,396.18,2024-03-19,2024-04-08,UPS,Sea,Yes
+SHP-40424,2024-09-20,Premier Raw Materials,Office Supplies,3102,1583.4,2024-09-23,2024-10-01,UPS,Road,Yes
+SHP-40425,2024-12-09,Global Parts Inc,Packaging,1226,4469.64,2024-12-10,2024-12-17,Local,Road,Yes
+SHP-40426,2024-05-26,Southern Logistics,Machinery,1272,8498.07,2024-05-29,2024-06-03,FedEx,Road,Yes
+SHP-40427,2024-12-05,Midwest Industrial,Office Supplies,928,94.5,2024-12-08,2024-12-29,UPS,Sea,Yes
+SHP-40428,2024-05-07,Reliable Metals Corp,Medical Supplies,789,10143.21,2024-05-10,2024-05-16,DHL,Road,Yes
+SHP-40429,2025-04-25,Southern Logistics,Raw Materials,1292,4372.62,2025-04-28,2025-05-13,UPS,Sea,Yes
+SHP-40430,2024-10-22,Pinnacle Materials,Textiles,2969,2113.81,2024-10-24,2024-11-23,FedEx,Sea,Yes
+SHP-40431,2024-03-30,Frontier Chemical Supply,Packaging,262,641.67,2024-04-02,2024-05-12,FedEx,Sea,No
+SHP-40432,2024-05-25,Valley Fabrication,Raw Materials,4609,1979.8,2024-05-26,2024-05-29,UPS,Air,Yes
+SHP-40433,2025-12-25,Harbor Trading Co,Food Ingredients,3055,2571.56,2025-12-27,2026-01-01,FedEx,Road,Yes
+SHP-40434,2024-08-10,Reliable Metals Corp,Textiles,674,3891.05,2024-08-11,2024-08-14,Local,Road,Yes
+SHP-40435,2024-11-23,Nordic Supply Group,Office Supplies,2405,1549.34,2024-11-25,2024-12-03,DHL,Rail,Yes
+SHP-40436,2024-09-27,Summit Electronics,Medical Supplies,3159,12348.35,2024-09-28,2024-10-11,DHL,Rail,No
+SHP-40437,2024-12-21,Harbor Trading Co,Chemicals,3990,6976.88,2024-12-22,2024-12-29,DHL,Road,Yes
+SHP-40438,2024-06-25,Continental Distributors,Electronics,3043,23179.65,2024-06-26,2024-07-03,Local,Road,Yes
+SHP-40439,2025-06-11,Reliable Metals Corp,Medical Supplies,1096,9121.52,2025-06-12,2025-07-03,UPS,Sea,Yes
+SHP-40440,2024-02-03,Midwest Industrial,Textiles,4110,6075.41,2024-02-05,2024-02-13,Local,Road,Yes
+SHP-40441,2025-02-16,Frontier Chemical Supply,Electronics,2022,11805.7,2025-02-19,2025-02-27,FedEx,Road,Yes
+SHP-40442,2025-07-03,Nordic Supply Group,Office Supplies,294,1538.85,2025-07-06,2025-07-13,DHL,Road,Yes
+SHP-40443,2024-09-14,Atlas Manufacturing,Textiles,2640,4882.49,2024-09-16,2024-09-22,FedEx,Road,Yes
+SHP-40444,2025-09-21,Nordic Supply Group,Chemicals,733,1037.82,2025-09-22,2025-09-30,UPS,Road,Yes
+SHP-40445,2024-04-22,Valley Fabrication,Packaging,2644,1407.85,2024-04-23,2024-04-28,UPS,Road,Yes
+SHP-40446,2024-06-20,Southern Logistics,Chemicals,3342,11320.24,2024-06-22,2024-07-20,FedEx,Sea,Yes
+SHP-40447,2025-09-10,Midwest Industrial,Automotive Parts,117,11627.33,2025-09-13,2025-09-20,FedEx,Road,Yes
+SHP-40448,2025-10-24,Valley Fabrication,Medical Supplies,2245,14267.66,2025-10-25,2025-12-08,UPS,Sea,No
+SHP-40449,2024-11-15,Nordic Supply Group,Food Ingredients,3199,3977.02,2024-11-17,2024-11-20,UPS,Road,Yes
+SHP-40450,2024-02-25,Harbor Trading Co,Packaging,976,4218.0,2024-02-27,2024-03-10,FedEx,Rail,Yes
+SHP-40451,2024-10-30,Pinnacle Materials,Chemicals,2163,1124.88,2024-11-02,2024-11-06,FedEx,Air,Yes
+SHP-40452,2024-07-28,Pacific Supply Co,Textiles,1432,5563.27,2024-07-30,2024-08-08,DHL,Road,No
+SHP-40453,2025-07-24,Pacific Supply Co,Packaging,3396,3300.46,2025-07-26,2025-07-29,UPS,Air,Yes
+SHP-40454,2024-11-17,Southern Logistics,Electronics,1110,5719.12,2024-11-20,2024-11-23,UPS,Air,Yes
+SHP-40455,2024-09-13,Southern Logistics,Textiles,1294,7673.26,2024-09-15,2024-09-20,FedEx,Road,Yes
+SHP-40456,2024-11-03,Frontier Chemical Supply,Machinery,3768,16402.84,2024-11-04,2024-11-14,UPS,Road,No
+SHP-40457,2025-03-11,Pacific Supply Co,Machinery,2518,17005.87,2025-03-14,2025-03-21,Local,Rail,Yes
+SHP-40458,2024-04-17,Reliable Metals Corp,Automotive Parts,3953,4675.0,2024-04-18,2024-04-19,FedEx,Air,Yes
+SHP-40459,2025-02-18,Premier Raw Materials,Medical Supplies,2584,10818.57,2025-02-21,2025-02-28,Local,Road,Yes
+SHP-40460,2025-04-08,Midwest Industrial,Textiles,3926,5911.76,2025-04-11,2025-04-20,Local,Rail,Yes
+SHP-40461,2024-04-29,Frontier Chemical Supply,Food Ingredients,4911,3109.24,2024-05-01,2024-05-04,DHL,Air,Yes
+SHP-40462,2024-09-26,Pacific Supply Co,Food Ingredients,769,5618.69,2024-09-28,2024-10-02,FedEx,Road,Yes
+SHP-40463,2025-11-25,Atlas Manufacturing,Office Supplies,149,1424.81,2025-11-27,2025-11-30,FedEx,Road,Yes
+SHP-40464,2025-10-06,Reliable Metals Corp,Textiles,1497,5201.99,2025-10-08,2025-10-14,FedEx,Rail,Yes
+SHP-40465,2025-04-29,Harbor Trading Co,Chemicals,1720,4131.88,2025-05-01,2025-05-04,UPS,Air,Yes
+SHP-40466,2024-03-11,Premier Raw Materials,Electronics,3287,18306.53,2024-03-12,2024-03-15,FedEx,Air,Yes
+SHP-40467,2024-10-19,Nordic Supply Group,Medical Supplies,4776,9624.06,2024-10-22,2024-10-27,DHL,Air,Yes
+SHP-40468,2025-05-13,Reliable Metals Corp,Office Supplies,4187,227.55,2025-05-14,2025-05-23,Local,Road,No
+SHP-40469,2025-11-25,Pinnacle Materials,Electronics,2872,20623.79,2025-11-27,2025-11-30,Local,Air,Yes
+SHP-40470,2025-02-06,Continental Distributors,Textiles,276,666.49,2025-02-09,2025-02-23,UPS,Rail,No
+SHP-40471,2025-06-05,Pacific Supply Co,Packaging,2678,3850.35,2025-06-08,2025-06-14,FedEx,Road,Yes
+SHP-40472,2025-02-27,Pacific Supply Co,Medical Supplies,2990,8527.47,2025-02-28,2025-03-07,FedEx,Road,Yes
+SHP-40473,2025-09-05,Eastern Components,Raw Materials,4893,2871.46,2025-09-07,2025-09-12,FedEx,Rail,Yes
+SHP-40474,2024-01-31,Southern Logistics,Raw Materials,3581,1793.86,2024-02-03,2024-02-07,Local,Air,Yes
+SHP-40475,2025-05-22,Premier Raw Materials,Medical Supplies,1115,532.92,2025-05-24,2025-06-01,UPS,Road,Yes
+SHP-40476,2025-06-22,Summit Electronics,Automotive Parts,4869,15448.16,2025-06-23,2025-08-01,FedEx,Sea,No
+SHP-40477,2025-10-03,Pinnacle Materials,Electronics,1027,13772.76,2025-10-06,2025-10-11,UPS,Road,Yes
+SHP-40478,2025-11-03,Nordic Supply Group,Medical Supplies,2756,9268.41,2025-11-06,2025-11-10,Local,Air,Yes
+SHP-40479,2024-04-06,Pacific Supply Co,Automotive Parts,3408,8079.91,2024-04-09,2024-04-12,DHL,Air,Yes
+SHP-40480,2024-11-23,Continental Distributors,Medical Supplies,144,2969.78,2024-11-26,2024-12-04,DHL,Road,Yes
+SHP-40481,2025-11-14,Midwest Industrial,Raw Materials,1593,14678.96,2025-11-17,2025-11-23,UPS,Road,Yes
+SHP-40482,2025-04-05,Nordic Supply Group,Chemicals,3072,6602.12,2025-04-08,2025-04-12,FedEx,Road,Yes
+SHP-40483,2025-01-20,Global Parts Inc,Packaging,1740,2779.74,2025-01-22,2025-02-23,UPS,Sea,No
+SHP-40484,2025-05-21,Pacific Supply Co,Textiles,2517,7062.56,2025-05-24,2025-05-27,DHL,Air,Yes
+SHP-40485,2024-02-18,Southern Logistics,Office Supplies,3827,1308.35,2024-02-20,2024-02-25,Local,Air,Yes
+SHP-40486,2024-01-14,Nordic Supply Group,Office Supplies,3486,2232.11,2024-01-17,2024-01-21,DHL,Road,Yes
+SHP-40487,2025-06-27,Southern Logistics,Food Ingredients,2444,587.7,2025-06-30,2025-07-26,FedEx,Sea,Yes
+SHP-40488,2024-01-22,Pinnacle Materials,Medical Supplies,1488,4848.54,2024-01-23,2024-01-26,UPS,Road,Yes
+SHP-40489,2024-11-19,Southern Logistics,Office Supplies,1449,1722.5,2024-11-21,2024-11-24,FedEx,Road,Yes
+SHP-40490,2024-10-11,Global Parts Inc,Machinery,1978,24815.0,2024-10-14,2024-10-26,FedEx,Rail,Yes
+SHP-40491,2025-11-02,Midwest Industrial,Office Supplies,4964,934.08,2025-11-05,2025-11-08,FedEx,Road,Yes
+SHP-40492,2024-10-22,Summit Electronics,Raw Materials,2555,6424.82,2024-10-23,2024-10-29,Local,Road,Yes
+SHP-40493,2024-10-04,Reliable Metals Corp,Textiles,644,7408.56,2024-10-07,2024-10-16,UPS,Road,No
+SHP-40494,2025-12-26,Continental Distributors,Automotive Parts,2150,13881.58,2025-12-28,2026-01-16,UPS,Sea,Yes
+SHP-40495,2024-08-28,Southern Logistics,Automotive Parts,1621,17587.58,2024-08-30,2024-09-03,UPS,Air,Yes
+SHP-40496,2025-06-28,Eastern Components,Automotive Parts,2404,16918.74,2025-07-01,2025-07-06,UPS,Road,Yes
+SHP-40497,2025-05-11,Pinnacle Materials,Food Ingredients,434,4263.02,2025-05-12,2025-05-21,FedEx,Road,No
+SHP-40498,2025-10-15,Premier Raw Materials,Automotive Parts,1185,4777.71,2025-10-16,2025-10-21,Local,Road,Yes
+SHP-40499,2024-02-14,Summit Electronics,Chemicals,1692,3694.75,2024-02-17,2024-03-03,UPS,Sea,Yes
+SHP-40500,2024-09-17,Continental Distributors,Medical Supplies,2140,10520.87,2024-09-18,2024-09-26,DHL,Road,Yes
+SHP-40501,2025-09-20,Eastern Components,Chemicals,1457,1860.55,2025-09-22,2025-09-30,Local,Road,Yes
+SHP-40502,2024-11-15,Midwest Industrial,Medical Supplies,431,7183.79,2024-11-16,2024-11-25,UPS,Rail,Yes
+SHP-40503,2025-04-22,Pacific Supply Co,Textiles,4710,4146.6,2025-04-25,2025-04-27,FedEx,Road,Yes
+SHP-40504,2024-12-27,Eastern Components,Textiles,3073,4094.84,2024-12-29,2025-01-06,DHL,Road,Yes
+SHP-40505,2025-12-28,Southern Logistics,Packaging,3617,1584.22,2025-12-29,2026-01-12,UPS,Sea,Yes
+SHP-40506,2025-07-01,Global Parts Inc,Food Ingredients,1245,1529.32,2025-07-03,2025-08-11,DHL,Sea,No
+SHP-40507,2024-03-09,Pacific Supply Co,Food Ingredients,3852,3117.66,2024-03-11,2024-04-23,UPS,Sea,No
+SHP-40508,2025-05-06,Global Parts Inc,Machinery,775,49164.05,2025-05-08,2025-05-20,FedEx,Rail,Yes
+SHP-40509,2024-05-29,Premier Raw Materials,Packaging,4231,4099.09,2024-05-31,2024-06-07,DHL,Road,Yes
+SHP-40510,2024-01-05,Valley Fabrication,Electronics,4905,12412.47,2024-01-06,2024-01-09,DHL,Air,Yes
+SHP-40511,2025-07-31,Atlas Manufacturing,Machinery,1710,30510.12,2025-08-03,2025-08-13,FedEx,Road,No
+SHP-40512,2025-01-31,Eastern Components,Machinery,4272,47213.11,2025-02-02,2025-02-13,FedEx,Rail,Yes
+SHP-40513,2024-01-30,Midwest Industrial,Office Supplies,4540,2161.65,2024-02-01,2024-02-25,FedEx,Sea,Yes
+SHP-40514,2024-09-28,Pinnacle Materials,Chemicals,1680,6201.91,2024-09-30,2024-10-06,DHL,Road,Yes
+SHP-40515,2024-11-28,Continental Distributors,Office Supplies,2025,1724.84,2024-11-30,2024-12-06,DHL,Road,Yes
+SHP-40516,2024-10-27,Atlas Manufacturing,Textiles,3751,3825.61,2024-10-28,2024-11-03,Local,Rail,Yes
+SHP-40517,2024-08-15,Reliable Metals Corp,Chemicals,3771,5945.37,2024-08-17,2024-08-26,Local,Rail,Yes
+SHP-40518,2025-09-29,Continental Distributors,Raw Materials,304,11942.47,2025-09-30,2025-10-30,FedEx,Sea,Yes
+SHP-40519,2025-12-23,Continental Distributors,Food Ingredients,2119,1552.49,2025-12-26,2026-01-02,UPS,Road,Yes
+SHP-40520,2025-06-25,Pacific Supply Co,Raw Materials,993,1168.39,2025-06-27,2025-06-30,Local,Air,Yes
+SHP-40521,2024-03-05,Harbor Trading Co,Raw Materials,1097,1841.57,2024-03-07,2024-03-08,FedEx,Air,Yes
+SHP-40522,2025-03-15,Southern Logistics,Packaging,605,1781.56,2025-03-18,2025-03-22,Local,Air,Yes
+SHP-40523,2025-08-02,Atlas Manufacturing,Packaging,1988,4330.75,2025-08-04,2025-08-20,FedEx,Sea,Yes
+SHP-40524,2024-05-20,Summit Electronics,Food Ingredients,3442,3296.98,2024-05-21,2024-05-31,UPS,Road,No
+SHP-40525,2025-10-21,Harbor Trading Co,Chemicals,2146,6510.22,2025-10-23,2025-11-02,DHL,Road,No
+SHP-40526,2025-12-26,Frontier Chemical Supply,Chemicals,2943,4074.96,2025-12-29,2026-01-06,UPS,Road,Yes
+SHP-40527,2024-04-02,Pinnacle Materials,Electronics,2390,8196.03,2024-04-03,2024-04-06,UPS,Road,Yes
+SHP-40528,2024-02-07,Reliable Metals Corp,Packaging,3814,3682.8,2024-02-08,2024-02-09,Local,Air,Yes
+SHP-40529,2024-11-17,Harbor Trading Co,Textiles,2996,7122.76,2024-11-18,2024-11-20,UPS,Road,Yes
+SHP-40530,2024-03-25,Midwest Industrial,Textiles,4639,2943.06,2024-03-27,2024-04-01,FedEx,Road,Yes
+SHP-40531,2024-11-07,Eastern Components,Raw Materials,430,5457.85,2024-11-08,2024-11-14,FedEx,Road,Yes
+SHP-40532,2024-03-29,Valley Fabrication,Packaging,3332,1935.31,2024-03-31,2024-04-04,UPS,Road,Yes
+SHP-40533,2024-05-19,Midwest Industrial,Packaging,708,2320.13,2024-05-21,2024-05-23,FedEx,Air,Yes
+SHP-40534,2024-05-02,Eastern Components,Automotive Parts,4662,16963.03,2024-05-04,2024-05-07,UPS,Road,Yes
+SHP-40535,2025-05-24,Global Parts Inc,Packaging,2350,885.6,2025-05-26,2025-05-29,DHL,Road,Yes
+SHP-40536,2024-10-06,Pacific Supply Co,Chemicals,3200,8981.58,2024-10-08,2024-10-17,UPS,Road,No
+SHP-40537,2025-09-28,Reliable Metals Corp,Office Supplies,845,544.54,2025-09-29,2025-10-21,DHL,Sea,Yes
+SHP-40538,2025-04-23,Southern Logistics,Machinery,4197,3069.52,2025-04-26,2025-06-04,FedEx,Sea,No
+SHP-40539,2024-10-10,Premier Raw Materials,Electronics,4657,21736.22,2024-10-12,2024-10-16,UPS,Air,Yes
+SHP-40540,2024-01-29,Southern Logistics,Chemicals,4924,9909.0,2024-01-30,2024-02-06,FedEx,Road,Yes
+SHP-40541,2025-03-21,Harbor Trading Co,Packaging,3645,604.28,2025-03-22,2025-03-23,DHL,Air,Yes
+SHP-40542,2025-11-10,Reliable Metals Corp,Medical Supplies,1918,11278.37,2025-11-13,2025-11-16,Local,Road,Yes
+SHP-40543,2024-10-07,Global Parts Inc,Chemicals,728,385.05,2024-10-10,2024-10-13,FedEx,Road,Yes
+SHP-40544,2025-06-24,Southern Logistics,Automotive Parts,1480,3718.95,2025-06-26,2025-07-28,DHL,Sea,No
+SHP-40545,2024-04-21,Eastern Components,Food Ingredients,1682,2091.49,2024-04-24,2024-04-29,DHL,Rail,Yes
+SHP-40546,2024-02-19,Pacific Supply Co,Office Supplies,3989,499.77,2024-02-22,2024-03-18,DHL,Sea,Yes
+SHP-40547,2024-01-10,Southern Logistics,Packaging,1444,4829.59,2024-01-13,2024-01-20,UPS,Rail,Yes
+SHP-40548,2024-02-27,Frontier Chemical Supply,Machinery,2446,32422.92,2024-02-28,2024-03-04,FedEx,Air,Yes
+SHP-40549,2025-04-03,Summit Electronics,Packaging,3136,223.64,2025-04-04,2025-04-09,FedEx,Air,Yes
+SHP-40550,2024-07-02,Continental Distributors,Packaging,247,3400.61,2024-07-03,2024-07-05,DHL,Air,Yes
+SHP-40551,2024-05-15,Pinnacle Materials,Medical Supplies,4721,12714.21,2024-05-18,2024-06-09,FedEx,Sea,Yes
+SHP-40552,2025-05-20,Summit Electronics,Electronics,2720,22200.82,2025-05-22,2025-06-03,UPS,Rail,Yes
+SHP-40553,2025-04-02,Atlas Manufacturing,Packaging,1188,3365.02,2025-04-05,2025-04-15,DHL,Road,No
+SHP-40554,2024-04-28,Frontier Chemical Supply,Machinery,3924,9001.5,2024-04-30,2024-05-28,FedEx,Sea,Yes
+SHP-40555,2024-03-13,Atlas Manufacturing,Chemicals,4810,4991.4,2024-03-16,2024-04-08,Local,Sea,Yes
+SHP-40556,2025-01-22,Harbor Trading Co,Medical Supplies,331,14794.04,2025-01-24,2025-01-29,Local,Road,Yes
+SHP-40557,2025-03-11,Nordic Supply Group,Office Supplies,1004,2554.73,2025-03-12,2025-03-16,DHL,Road,Yes
+SHP-40558,2024-01-28,Harbor Trading Co,Textiles,4053,7191.7,2024-01-31,2024-02-02,DHL,Road,Yes
+SHP-40559,2024-03-14,Continental Distributors,Raw Materials,3678,13588.29,2024-03-16,2024-03-22,DHL,Road,Yes
+SHP-40560,2024-04-14,Nordic Supply Group,Medical Supplies,414,10112.45,2024-04-17,2024-05-18,DHL,Sea,Yes
+SHP-40561,2025-09-15,Atlas Manufacturing,Chemicals,2367,11721.27,2025-09-17,2025-10-17,DHL,Sea,Yes
+SHP-40562,2024-09-28,Premier Raw Materials,Electronics,290,2066.19,2024-10-01,2024-10-15,DHL,Sea,Yes
+SHP-40563,2025-04-06,Global Parts Inc,Medical Supplies,3039,1821.46,2025-04-07,2025-04-14,Local,Road,Yes
+SHP-40564,2024-01-21,Eastern Components,Food Ingredients,3555,1941.49,2024-01-24,2024-01-27,Local,Air,Yes
+SHP-40565,2025-05-12,Harbor Trading Co,Office Supplies,1979,2240.49,2025-05-15,2025-05-28,DHL,Rail,No
+SHP-40566,2024-12-02,Harbor Trading Co,Chemicals,1726,7046.66,2024-12-04,2024-12-13,DHL,Road,No
+SHP-40567,2024-10-09,Atlas Manufacturing,Packaging,1752,3460.99,2024-10-10,2024-10-21,UPS,Rail,Yes
+SHP-40568,2024-11-01,Eastern Components,Packaging,2914,1456.6,2024-11-02,2024-11-10,DHL,Road,Yes
+SHP-40569,2024-08-20,Nordic Supply Group,Food Ingredients,864,2338.09,2024-08-23,2024-09-02,FedEx,Road,No
+SHP-40570,2024-06-20,Valley Fabrication,Electronics,2219,13112.15,2024-06-23,2024-06-28,FedEx,Road,Yes
+SHP-40571,2024-02-15,Summit Electronics,Packaging,4584,3902.71,2024-02-18,2024-02-21,UPS,Road,Yes
+SHP-40572,2024-01-27,Global Parts Inc,Raw Materials,805,6954.53,2024-01-29,2024-01-31,Local,Air,Yes
+SHP-40573,2025-09-06,Pinnacle Materials,Automotive Parts,3528,18665.68,2025-09-09,2025-10-08,UPS,Sea,Yes
+SHP-40574,2024-03-08,Frontier Chemical Supply,Food Ingredients,974,4754.85,2024-03-10,2024-03-12,FedEx,Road,Yes
+SHP-40575,2024-09-25,Summit Electronics,Food Ingredients,4688,3396.12,2024-09-26,2024-10-01,DHL,Road,Yes
+SHP-40576,2025-05-06,Premier Raw Materials,Medical Supplies,1778,1423.56,2025-05-07,2025-05-15,DHL,Road,Yes
+SHP-40577,2024-05-20,Reliable Metals Corp,Machinery,1774,5696.11,2024-05-22,2024-06-06,FedEx,Rail,No
+SHP-40578,2025-05-13,Nordic Supply Group,Textiles,3543,2901.59,2025-05-16,2025-05-21,FedEx,Air,Yes
+SHP-40579,2024-04-22,Southern Logistics,Raw Materials,3175,14439.21,2024-04-25,2024-05-18,UPS,Sea,Yes
+SHP-40580,2025-04-30,Premier Raw Materials,Chemicals,356,1899.65,2025-05-02,2025-05-16,DHL,Rail,No
+SHP-40581,2025-10-10,Global Parts Inc,Raw Materials,2224,4263.74,2025-10-13,2025-10-14,UPS,Air,Yes
+SHP-40582,2025-09-10,Continental Distributors,Automotive Parts,4586,8150.08,2025-09-13,2025-10-14,UPS,Sea,Yes
+SHP-40583,2025-08-21,Frontier Chemical Supply,Food Ingredients,688,5516.2,2025-08-24,2025-08-29,FedEx,Road,Yes
+SHP-40584,2025-03-10,Frontier Chemical Supply,Packaging,2820,4680.66,2025-03-13,2025-03-23,UPS,Road,No
+SHP-40585,2024-05-02,Continental Distributors,Food Ingredients,3084,1401.64,2024-05-04,2024-06-02,DHL,Sea,Yes
+SHP-40586,2024-04-20,Valley Fabrication,Office Supplies,4874,572.03,2024-04-23,2024-05-28,UPS,Sea,No
+SHP-40587,2024-10-12,Valley Fabrication,Packaging,1892,3996.92,2024-10-15,2024-10-16,FedEx,Air,Yes
+SHP-40588,2025-07-27,Frontier Chemical Supply,Chemicals,3885,8720.42,2025-07-28,2025-08-11,FedEx,Rail,No
+SHP-40589,2025-03-05,Midwest Industrial,Chemicals,1670,11014.11,2025-03-07,2025-04-18,UPS,Sea,No
+SHP-40590,2025-06-28,Eastern Components,Chemicals,1467,7850.42,2025-07-01,2025-07-08,FedEx,Road,Yes
+SHP-40591,2025-10-18,Global Parts Inc,Packaging,233,4537.99,2025-10-19,2025-11-06,UPS,Sea,Yes
+SHP-40592,2024-11-15,Frontier Chemical Supply,Chemicals,71,4214.45,2024-11-16,2024-11-22,FedEx,Road,Yes
+SHP-40593,2024-09-11,Nordic Supply Group,Food Ingredients,630,5030.69,2024-09-14,2024-09-20,FedEx,Rail,Yes
+SHP-40594,2024-12-18,Atlas Manufacturing,Raw Materials,1060,10203.32,2024-12-21,2024-12-22,DHL,Air,Yes
+SHP-40595,2025-11-26,Reliable Metals Corp,Electronics,1354,5917.77,2025-11-28,2025-12-09,DHL,Rail,Yes
+SHP-40596,2024-12-02,Harbor Trading Co,Electronics,3043,8058.44,2024-12-05,2024-12-13,Local,Road,Yes
+SHP-40597,2025-09-04,Frontier Chemical Supply,Textiles,2020,7838.24,2025-09-06,2025-09-16,DHL,Road,No
+SHP-40598,2024-12-23,Global Parts Inc,Office Supplies,2916,2352.3,2024-12-26,2024-12-28,DHL,Road,Yes
+SHP-40599,2025-04-22,Summit Electronics,Raw Materials,102,10462.81,2025-04-24,2025-04-28,FedEx,Road,Yes
+SHP-40600,2024-09-15,Frontier Chemical Supply,Textiles,2458,7457.6,2024-09-16,2024-09-21,DHL,Air,Yes
+SHP-40601,2024-05-29,Atlas Manufacturing,Textiles,4608,6494.58,2024-05-30,2024-06-03,DHL,Air,Yes
+SHP-40602,2025-05-05,Pacific Supply Co,Packaging,3884,3725.5,2025-05-08,2025-05-18,UPS,Rail,Yes
+SHP-40603,2024-06-23,Pinnacle Materials,Packaging,1960,4106.01,2024-06-25,2024-07-15,UPS,Sea,Yes
+SHP-40604,2025-05-18,Valley Fabrication,Packaging,3800,802.62,2025-05-21,2025-06-12,DHL,Sea,Yes
+SHP-40605,2025-10-26,Premier Raw Materials,Electronics,1041,8903.02,2025-10-28,2025-11-07,DHL,Road,No
+SHP-40606,2025-09-02,Continental Distributors,Food Ingredients,4342,1279.33,2025-09-04,2025-09-10,UPS,Road,Yes
+SHP-40607,2024-03-02,Pacific Supply Co,Electronics,1357,8544.42,2024-03-04,2024-04-12,FedEx,Sea,No
+SHP-40608,2024-02-05,Continental Distributors,Chemicals,3404,4128.89,2024-02-08,2024-02-15,UPS,Rail,Yes
+SHP-40609,2025-03-10,Continental Distributors,Textiles,2727,7476.78,2025-03-12,2025-03-14,UPS,Air,Yes
+SHP-40610,2024-10-11,Continental Distributors,Office Supplies,200,1287.62,2024-10-12,2024-10-21,DHL,Road,No
+SHP-40611,2025-12-12,Harbor Trading Co,Packaging,185,941.83,2025-12-14,2025-12-19,DHL,Air,Yes
+SHP-40612,2024-12-06,Nordic Supply Group,Food Ingredients,3683,1955.48,2024-12-08,2024-12-16,UPS,Road,Yes
+SHP-40613,2025-06-18,Valley Fabrication,Food Ingredients,1725,2849.49,2025-06-19,2025-06-21,FedEx,Road,Yes
+SHP-40614,2025-08-13,Midwest Industrial,Chemicals,2196,7633.15,2025-08-16,2025-08-18,Local,Air,Yes
+SHP-40615,2025-07-16,Southern Logistics,Automotive Parts,1438,3514.49,2025-07-19,2025-07-20,UPS,Air,Yes
+SHP-40616,2025-06-23,Harbor Trading Co,Automotive Parts,3137,4651.29,2025-06-25,2025-06-27,UPS,Road,Yes
+SHP-40617,2025-09-04,Midwest Industrial,Automotive Parts,4795,1315.06,2025-09-05,2025-09-10,UPS,Air,Yes
+SHP-40618,2024-09-13,Valley Fabrication,Raw Materials,214,10310.85,2024-09-15,2024-09-18,FedEx,Road,Yes
+SHP-40619,2025-09-21,Nordic Supply Group,Food Ingredients,3920,4937.55,2025-09-24,2025-10-04,Local,Road,No
+SHP-40620,2024-04-16,Atlas Manufacturing,Electronics,1764,19787.57,2024-04-18,2024-04-29,DHL,Rail,Yes
+SHP-40621,2024-07-16,Atlas Manufacturing,Textiles,1501,2369.1,2024-07-17,2024-07-22,DHL,Air,Yes
+SHP-40622,2025-05-22,Premier Raw Materials,Automotive Parts,1236,1021.28,2025-05-24,2025-05-30,FedEx,Road,Yes
+SHP-40623,2024-02-14,Reliable Metals Corp,Automotive Parts,295,14584.26,2024-02-15,2024-02-20,FedEx,Air,Yes
+SHP-40624,2024-11-12,Pinnacle Materials,Chemicals,3867,8876.73,2024-11-15,2024-11-21,FedEx,Road,Yes
+SHP-40625,2025-09-23,Summit Electronics,Chemicals,4004,1456.08,2025-09-24,2025-10-12,FedEx,Sea,Yes
+SHP-40626,2024-12-10,Global Parts Inc,Food Ingredients,1231,5936.34,2024-12-12,2024-12-15,DHL,Air,Yes
+SHP-40627,2025-08-09,Eastern Components,Office Supplies,1949,2258.67,2025-08-11,2025-08-15,Local,Road,Yes
+SHP-40628,2024-04-04,Frontier Chemical Supply,Automotive Parts,1484,15014.0,2024-04-07,2024-04-15,Local,Road,Yes
+SHP-40629,2025-11-16,Frontier Chemical Supply,Chemicals,2966,2136.19,2025-11-17,2025-11-24,FedEx,Road,Yes
+SHP-40630,2025-10-03,Frontier Chemical Supply,Raw Materials,2137,4055.21,2025-10-05,2025-11-04,UPS,Sea,Yes
+SHP-40631,2025-08-25,Midwest Industrial,Chemicals,590,5343.23,2025-08-27,2025-09-08,UPS,Rail,Yes
+SHP-40632,2025-01-12,Frontier Chemical Supply,Machinery,2779,19094.55,2025-01-13,2025-01-20,FedEx,Road,Yes
+SHP-40633,2024-10-30,Global Parts Inc,Chemicals,4666,7205.05,2024-11-02,2024-11-09,Local,Road,Yes
+SHP-40634,2025-09-13,Atlas Manufacturing,Electronics,1623,16937.04,2025-09-15,2025-09-25,DHL,Rail,Yes
+SHP-40635,2025-05-13,Pinnacle Materials,Medical Supplies,2364,7009.88,2025-05-14,2025-05-17,FedEx,Road,Yes
+SHP-40636,2025-09-16,Reliable Metals Corp,Food Ingredients,1296,1373.89,2025-09-18,2025-09-20,FedEx,Road,Yes
+SHP-40637,2024-03-07,Eastern Components,Machinery,1222,45201.65,2024-03-10,2024-03-14,FedEx,Air,Yes
+SHP-40638,2024-12-06,Southern Logistics,Raw Materials,4383,11697.52,2024-12-08,2024-12-13,UPS,Road,Yes
+SHP-40639,2025-07-14,Eastern Components,Medical Supplies,1979,8149.59,2025-07-16,2025-07-19,FedEx,Road,Yes
+SHP-40640,2025-04-21,Reliable Metals Corp,Packaging,2799,4055.71,2025-04-24,2025-04-30,Local,Rail,Yes
+SHP-40641,2024-08-14,Atlas Manufacturing,Machinery,1595,34224.68,2024-08-17,2024-08-24,UPS,Road,Yes
+SHP-40642,2025-02-13,Atlas Manufacturing,Electronics,136,3771.87,2025-02-14,2025-02-19,DHL,Road,Yes
+SHP-40643,2025-06-04,Frontier Chemical Supply,Office Supplies,177,1815.08,2025-06-07,2025-06-16,Local,Road,No
+SHP-40644,2024-03-18,Frontier Chemical Supply,Electronics,3106,2527.62,2024-03-19,2024-03-25,UPS,Rail,Yes
+SHP-40645,2025-02-16,Valley Fabrication,Automotive Parts,2719,17132.37,2025-02-17,2025-03-09,UPS,Sea,Yes
+SHP-40646,2025-06-24,Reliable Metals Corp,Medical Supplies,4486,12250.94,2025-06-25,2025-06-28,FedEx,Road,Yes
+SHP-40647,2024-08-13,Eastern Components,Raw Materials,4431,12545.76,2024-08-15,2024-09-05,Local,Sea,Yes
+SHP-40648,2025-12-26,Atlas Manufacturing,Electronics,1223,12727.15,2025-12-27,2026-01-30,UPS,Sea,No
+SHP-40649,2025-07-24,Global Parts Inc,Medical Supplies,977,9133.81,2025-07-26,2025-08-09,FedEx,Rail,No
+SHP-40650,2024-07-02,Pinnacle Materials,Textiles,507,6934.83,2024-07-03,2024-07-04,FedEx,Air,Yes
+SHP-40651,2024-09-10,Continental Distributors,Chemicals,3880,1927.0,2024-09-13,2024-10-04,Local,Sea,Yes
+SHP-40652,2025-04-05,Atlas Manufacturing,Machinery,3542,16948.41,2025-04-06,2025-04-11,UPS,Road,Yes
+SHP-40653,2024-08-10,Pinnacle Materials,Textiles,738,286.77,2024-08-12,2024-08-15,UPS,Road,Yes
+SHP-40654,2024-10-28,Harbor Trading Co,Food Ingredients,4495,3891.9,2024-10-29,2024-10-31,DHL,Road,Yes
+SHP-40655,2024-01-12,Reliable Metals Corp,Automotive Parts,641,17742.2,2024-01-13,2024-02-19,FedEx,Sea,No
+SHP-40656,2025-05-31,Pinnacle Materials,Food Ingredients,1111,1284.65,2025-06-01,2025-06-06,DHL,Road,Yes
+SHP-40657,2025-09-22,Continental Distributors,Office Supplies,2874,531.02,2025-09-25,2025-10-02,UPS,Road,Yes
+SHP-40658,2025-02-15,Pinnacle Materials,Chemicals,1405,3277.29,2025-02-18,2025-03-21,FedEx,Sea,Yes
+SHP-40659,2025-06-25,Summit Electronics,Raw Materials,1179,2295.77,2025-06-27,2025-08-05,UPS,Sea,No
+SHP-40660,2024-02-23,Valley Fabrication,Automotive Parts,3012,11595.08,2024-02-26,2024-02-29,UPS,Air,Yes
+SHP-40661,2024-01-13,Global Parts Inc,Food Ingredients,2348,1776.1,2024-01-16,2024-01-19,UPS,Road,Yes
+SHP-40662,2025-06-01,Continental Distributors,Medical Supplies,855,8001.84,2025-06-02,2025-07-11,Local,Sea,No
+SHP-40663,2025-03-24,Eastern Components,Electronics,2431,19794.9,2025-03-25,2025-03-29,DHL,Air,Yes
+SHP-40664,2025-08-20,Southern Logistics,Machinery,534,3567.43,2025-08-23,2025-09-03,FedEx,Rail,Yes
+SHP-40665,2025-09-11,Continental Distributors,Textiles,257,1144.37,2025-09-13,2025-09-19,UPS,Road,Yes
+SHP-40666,2024-09-21,Nordic Supply Group,Medical Supplies,1670,3665.81,2024-09-24,2024-10-07,UPS,Rail,No
+SHP-40667,2025-08-04,Pacific Supply Co,Machinery,3654,5037.44,2025-08-05,2025-08-09,FedEx,Road,Yes
+SHP-40668,2024-06-06,Frontier Chemical Supply,Chemicals,2594,1302.67,2024-06-08,2024-06-10,DHL,Road,Yes
+SHP-40669,2025-11-07,Frontier Chemical Supply,Textiles,2013,5464.32,2025-11-09,2025-11-21,UPS,Rail,Yes
+SHP-40670,2024-06-21,Harbor Trading Co,Chemicals,3521,6366.84,2024-06-23,2024-07-17,Local,Sea,Yes
+SHP-40671,2025-02-01,Global Parts Inc,Chemicals,1341,6693.88,2025-02-02,2025-02-10,FedEx,Road,Yes
+SHP-40672,2024-09-14,Eastern Components,Raw Materials,4595,11631.52,2024-09-15,2024-09-20,FedEx,Rail,Yes
+SHP-40673,2025-08-09,Premier Raw Materials,Food Ingredients,4556,4946.24,2025-08-12,2025-08-15,DHL,Road,Yes
+SHP-40674,2025-07-18,Summit Electronics,Machinery,872,36547.17,2025-07-19,2025-07-30,DHL,Rail,Yes
+SHP-40675,2025-06-28,Reliable Metals Corp,Raw Materials,640,9618.01,2025-06-30,2025-07-06,DHL,Road,Yes
+SHP-40676,2025-01-28,Frontier Chemical Supply,Office Supplies,3736,2809.16,2025-01-29,2025-02-04,UPS,Road,Yes
+SHP-40677,2025-02-12,Frontier Chemical Supply,Textiles,1685,5607.25,2025-02-13,2025-02-17,DHL,Road,Yes
+SHP-40678,2025-05-22,Premier Raw Materials,Office Supplies,486,218.8,2025-05-23,2025-06-15,Local,Sea,Yes
+SHP-40679,2024-03-09,Midwest Industrial,Textiles,3148,7650.58,2024-03-11,2024-04-13,DHL,Sea,No
+SHP-40680,2025-08-11,Pinnacle Materials,Chemicals,326,5850.85,2025-08-14,2025-08-19,DHL,Road,Yes
+SHP-40681,2024-04-21,Southern Logistics,Medical Supplies,2897,11083.15,2024-04-24,2024-04-30,UPS,Road,Yes
+SHP-40682,2024-01-29,Summit Electronics,Office Supplies,172,2626.38,2024-02-01,2024-03-07,FedEx,Sea,No
+SHP-40683,2024-08-21,Eastern Components,Automotive Parts,2008,6704.18,2024-08-23,2024-08-31,FedEx,Road,Yes
+SHP-40684,2024-03-06,Midwest Industrial,Automotive Parts,777,10266.22,2024-03-09,2024-04-22,DHL,Sea,No
+SHP-40685,2025-03-23,Pinnacle Materials,Textiles,2509,5669.12,2025-03-24,2025-04-08,FedEx,Rail,No
+SHP-40686,2024-10-04,Reliable Metals Corp,Chemicals,2477,4852.09,2024-10-06,2024-10-11,Local,Rail,Yes
+SHP-40687,2024-03-03,Midwest Industrial,Machinery,1557,5883.3,2024-03-06,2024-03-12,DHL,Road,Yes
+SHP-40688,2025-10-28,Reliable Metals Corp,Electronics,4270,10335.99,2025-10-30,2025-11-04,FedEx,Air,Yes
+SHP-40689,2024-08-19,Eastern Components,Textiles,1743,1654.56,2024-08-22,2024-09-02,DHL,Rail,Yes
+SHP-40690,2024-05-15,Atlas Manufacturing,Medical Supplies,3506,2796.06,2024-05-17,2024-05-26,UPS,Rail,Yes
+SHP-40691,2024-12-05,Continental Distributors,Food Ingredients,160,1514.88,2024-12-07,2024-12-15,DHL,Rail,Yes
+SHP-40692,2025-04-26,Atlas Manufacturing,Machinery,1233,16742.62,2025-04-29,2025-05-03,DHL,Road,Yes
+SHP-40693,2025-10-03,Midwest Industrial,Machinery,3079,20497.67,2025-10-04,2025-10-07,FedEx,Road,Yes
+SHP-40694,2025-01-07,Summit Electronics,Packaging,3112,3990.28,2025-01-10,2025-01-16,DHL,Road,Yes
+SHP-40695,2024-04-03,Pinnacle Materials,Automotive Parts,859,6413.27,2024-04-04,2024-04-07,UPS,Air,Yes
+SHP-40696,2025-06-25,Atlas Manufacturing,Medical Supplies,3064,4176.57,2025-06-27,2025-07-07,FedEx,Road,No
+SHP-40697,2024-11-02,Midwest Industrial,Machinery,2219,6071.87,2024-11-05,2024-11-12,FedEx,Road,Yes
+SHP-40698,2024-12-27,Summit Electronics,Office Supplies,4101,962.27,2024-12-30,2025-01-08,UPS,Road,No
+SHP-40699,2025-04-01,Valley Fabrication,Medical Supplies,960,13181.59,2025-04-04,2025-04-05,UPS,Air,Yes
+SHP-40700,2024-07-25,Global Parts Inc,Electronics,3970,6443.97,2024-07-27,2024-07-28,FedEx,Air,Yes
+SHP-40701,2024-06-13,Reliable Metals Corp,Chemicals,4240,3397.82,2024-06-16,2024-06-22,UPS,Road,Yes
+SHP-40702,2024-09-14,Southern Logistics,Electronics,4257,15853.89,2024-09-15,2024-09-20,FedEx,Air,Yes
+SHP-40703,2024-11-09,Summit Electronics,Raw Materials,2731,12905.41,2024-11-11,2024-12-24,DHL,Sea,No
+SHP-40704,2024-03-07,Southern Logistics,Office Supplies,1647,2411.04,2024-03-10,2024-03-25,DHL,Rail,No
+SHP-40705,2024-02-12,Eastern Components,Electronics,1959,17148.12,2024-02-15,2024-02-17,UPS,Air,Yes
+SHP-40706,2025-08-11,Midwest Industrial,Chemicals,1253,10343.18,2025-08-14,2025-08-16,FedEx,Air,Yes
+SHP-40707,2025-03-06,Premier Raw Materials,Food Ingredients,3818,519.72,2025-03-09,2025-04-23,UPS,Sea,No
+SHP-40708,2024-02-03,Nordic Supply Group,Office Supplies,153,2834.91,2024-02-05,2024-02-07,UPS,Road,Yes
+SHP-40709,2025-04-19,Midwest Industrial,Food Ingredients,483,1763.81,2025-04-21,2025-04-23,FedEx,Road,Yes
+SHP-40710,2024-05-13,Atlas Manufacturing,Chemicals,1763,2297.5,2024-05-14,2024-05-18,DHL,Road,Yes
+SHP-40711,2024-05-10,Southern Logistics,Packaging,2067,614.77,2024-05-12,2024-05-26,UPS,Rail,No
+SHP-40712,2024-05-26,Valley Fabrication,Textiles,4394,4851.91,2024-05-29,2024-06-02,FedEx,Road,Yes
+SHP-40713,2024-04-02,Midwest Industrial,Office Supplies,3496,1442.07,2024-04-03,2024-04-10,Local,Road,Yes
+SHP-40714,2025-03-21,Valley Fabrication,Raw Materials,2442,12282.1,2025-03-22,2025-03-24,FedEx,Air,Yes
+SHP-40715,2025-10-16,Midwest Industrial,Textiles,802,6200.04,2025-10-17,2025-10-20,DHL,Road,Yes
+SHP-40716,2024-05-22,Frontier Chemical Supply,Food Ingredients,1951,3704.9,2024-05-25,2024-07-02,FedEx,Sea,No
+SHP-40717,2024-10-10,Midwest Industrial,Automotive Parts,2845,9217.07,2024-10-11,2024-11-19,FedEx,Sea,No
+SHP-40718,2024-01-23,Nordic Supply Group,Packaging,1465,1589.53,2024-01-26,2024-02-09,FedEx,Sea,Yes
+SHP-40719,2024-12-16,Pinnacle Materials,Raw Materials,1846,2209.93,2024-12-17,2024-12-18,FedEx,Air,Yes
+SHP-40720,2025-07-25,Atlas Manufacturing,Textiles,4054,2716.29,2025-07-27,2025-08-06,UPS,Road,No
+SHP-40721,2025-06-05,Global Parts Inc,Office Supplies,4254,384.7,2025-06-08,2025-06-12,Local,Road,Yes
+SHP-40722,2025-12-08,Global Parts Inc,Packaging,804,4553.58,2025-12-09,2025-12-14,FedEx,Air,Yes
+SHP-40723,2025-08-15,Valley Fabrication,Machinery,4763,15147.47,2025-08-18,2025-08-24,Local,Road,Yes
+SHP-40724,2025-02-28,Reliable Metals Corp,Packaging,4180,521.19,2025-03-01,2025-04-15,DHL,Sea,No
+SHP-40725,2024-03-08,Reliable Metals Corp,Raw Materials,3471,7614.06,2024-03-11,2024-03-15,DHL,Road,Yes
+SHP-40726,2024-07-14,Eastern Components,Chemicals,550,11736.32,2024-07-17,2024-07-18,DHL,Air,Yes
+SHP-40727,2025-09-20,Summit Electronics,Office Supplies,2109,390.79,2025-09-22,2025-10-01,FedEx,Road,No
+SHP-40728,2024-09-14,Southern Logistics,Textiles,3439,1724.6,2024-09-16,2024-10-26,Local,Sea,No
+SHP-40729,2024-02-14,Pacific Supply Co,Office Supplies,3063,1222.3,2024-02-16,2024-02-26,Local,Rail,Yes
+SHP-40730,2024-06-28,Reliable Metals Corp,Machinery,2826,36979.9,2024-06-30,2024-07-12,UPS,Rail,Yes
+SHP-40731,2025-09-17,Global Parts Inc,Food Ingredients,1654,350.39,2025-09-18,2025-09-21,DHL,Road,Yes
+SHP-40732,2024-10-16,Reliable Metals Corp,Chemicals,3650,3279.37,2024-10-18,2024-10-30,UPS,Rail,Yes
+SHP-40733,2024-02-13,Valley Fabrication,Machinery,1633,38958.22,2024-02-16,2024-02-22,UPS,Road,Yes
+SHP-40734,2025-12-15,Pinnacle Materials,Chemicals,4179,6222.96,2025-12-18,2025-12-26,UPS,Road,Yes
+SHP-40735,2024-08-27,Continental Distributors,Medical Supplies,2966,1913.8,2024-08-30,2024-09-03,DHL,Air,Yes
+SHP-40736,2025-10-10,Global Parts Inc,Electronics,4981,20027.25,2025-10-12,2025-10-23,FedEx,Rail,Yes
+SHP-40737,2025-02-19,Eastern Components,Medical Supplies,3256,4748.76,2025-02-20,2025-02-27,Local,Road,Yes
+SHP-40738,2025-04-15,Premier Raw Materials,Machinery,1449,34781.4,2025-04-18,2025-04-26,UPS,Road,Yes
+SHP-40739,2025-10-20,Summit Electronics,Automotive Parts,1741,2309.04,2025-10-21,2025-10-23,FedEx,Road,Yes
+SHP-40740,2024-06-19,Global Parts Inc,Chemicals,1364,9179.95,2024-06-21,2024-07-06,Local,Rail,No
+SHP-40741,2025-01-28,Valley Fabrication,Textiles,1364,7286.05,2025-01-30,2025-02-07,UPS,Road,Yes
+SHP-40742,2024-04-29,Global Parts Inc,Automotive Parts,2493,13720.91,2024-05-01,2024-05-10,DHL,Road,No
+SHP-40743,2024-01-02,Southern Logistics,Raw Materials,1688,7943.84,2024-01-05,2024-02-07,FedEx,Sea,No
+SHP-40744,2025-07-24,Reliable Metals Corp,Automotive Parts,3105,4123.49,2025-07-25,2025-07-27,FedEx,Road,Yes
+SHP-40745,2025-10-11,Global Parts Inc,Chemicals,2344,1807.07,2025-10-12,2025-10-14,Local,Air,Yes
+SHP-40746,2025-02-12,Reliable Metals Corp,Automotive Parts,4388,15248.86,2025-02-13,2025-02-22,FedEx,Road,No
+SHP-40747,2025-08-30,Summit Electronics,Office Supplies,33,2600.89,2025-09-02,2025-09-05,UPS,Air,Yes
+SHP-40748,2024-11-25,Frontier Chemical Supply,Electronics,2522,1048.4,2024-11-26,2024-12-05,FedEx,Rail,Yes
+SHP-40749,2024-03-04,Atlas Manufacturing,Office Supplies,661,2521.38,2024-03-06,2024-03-09,UPS,Air,Yes
+SHP-40750,2025-07-03,Continental Distributors,Textiles,2829,5204.76,2025-07-05,2025-08-06,DHL,Sea,No
+SHP-40751,2024-08-08,Pacific Supply Co,Machinery,3823,2486.31,2024-08-09,2024-08-17,UPS,Road,Yes
+SHP-40752,2024-04-01,Global Parts Inc,Chemicals,4355,3775.79,2024-04-02,2024-04-09,FedEx,Road,Yes
+SHP-40753,2024-02-14,Southern Logistics,Food Ingredients,3211,3775.1,2024-02-17,2024-02-26,UPS,Road,No
+SHP-40754,2025-07-02,Premier Raw Materials,Electronics,2869,2090.16,2025-07-04,2025-08-11,UPS,Sea,No
+SHP-40755,2025-07-09,Atlas Manufacturing,Food Ingredients,661,5204.14,2025-07-12,2025-07-22,FedEx,Rail,Yes
+SHP-40756,2025-09-22,Premier Raw Materials,Machinery,4367,30213.85,2025-09-25,2025-09-27,UPS,Air,Yes
+SHP-40757,2025-12-26,Harbor Trading Co,Food Ingredients,2225,4151.04,2025-12-29,2026-01-06,UPS,Road,Yes
+SHP-40758,2024-11-03,Summit Electronics,Chemicals,2355,8460.62,2024-11-04,2024-11-09,DHL,Air,Yes
+SHP-40759,2025-05-27,Premier Raw Materials,Textiles,3442,681.5,2025-05-29,2025-06-05,DHL,Road,Yes
+SHP-40760,2024-08-01,Global Parts Inc,Electronics,420,19924.31,2024-08-04,2024-08-09,DHL,Road,Yes
+SHP-40761,2025-06-07,Reliable Metals Corp,Medical Supplies,1930,4088.21,2025-06-09,2025-06-14,FedEx,Road,Yes
+SHP-40762,2024-08-16,Harbor Trading Co,Machinery,572,15365.65,2024-08-19,2024-08-20,DHL,Air,Yes
+SHP-40763,2025-08-18,Premier Raw Materials,Automotive Parts,397,12138.82,2025-08-21,2025-08-29,UPS,Rail,Yes
+SHP-40764,2025-06-12,Atlas Manufacturing,Raw Materials,1812,11565.27,2025-06-13,2025-06-23,UPS,Road,No
+SHP-40765,2025-07-16,Southern Logistics,Medical Supplies,791,12258.34,2025-07-18,2025-07-28,FedEx,Road,No
+SHP-40766,2024-06-13,Valley Fabrication,Packaging,952,3849.5,2024-06-14,2024-06-18,FedEx,Road,Yes
+SHP-40767,2024-01-29,Harbor Trading Co,Chemicals,2369,1490.86,2024-01-30,2024-02-06,DHL,Rail,Yes
+SHP-40768,2025-09-07,Reliable Metals Corp,Raw Materials,3864,14947.33,2025-09-09,2025-09-11,UPS,Air,Yes
+SHP-40769,2024-09-12,Continental Distributors,Chemicals,2072,6526.37,2024-09-13,2024-09-21,UPS,Rail,Yes
+SHP-40770,2024-12-10,Pacific Supply Co,Chemicals,2958,9425.33,2024-12-12,2024-12-15,FedEx,Road,Yes
+SHP-40771,2024-12-19,Global Parts Inc,Food Ingredients,1177,1428.99,2024-12-20,2024-12-21,FedEx,Air,Yes
+SHP-40772,2024-01-30,Pacific Supply Co,Packaging,859,3080.45,2024-02-02,2024-02-07,UPS,Rail,Yes
+SHP-40773,2025-05-22,Summit Electronics,Machinery,1975,44716.96,2025-05-23,2025-06-01,FedEx,Road,No
+SHP-40774,2024-02-09,Southern Logistics,Office Supplies,4417,2366.47,2024-02-10,2024-02-18,UPS,Road,Yes
+SHP-40775,2024-10-17,Southern Logistics,Chemicals,3524,1364.7,2024-10-19,2024-10-27,UPS,Rail,Yes
+SHP-40776,2025-06-16,Valley Fabrication,Automotive Parts,1811,7046.85,2025-06-19,2025-07-24,DHL,Sea,No
+SHP-40777,2025-04-17,Harbor Trading Co,Medical Supplies,645,4451.86,2025-04-19,2025-04-21,Local,Air,Yes
+SHP-40778,2024-05-16,Pacific Supply Co,Packaging,1911,3501.76,2024-05-18,2024-06-02,FedEx,Sea,Yes
+SHP-40779,2025-01-18,Harbor Trading Co,Textiles,1730,6557.21,2025-01-20,2025-02-04,Local,Rail,No
+SHP-40780,2024-05-20,Pacific Supply Co,Medical Supplies,4888,2602.98,2024-05-23,2024-05-27,Local,Air,Yes
+SHP-40781,2024-11-08,Summit Electronics,Medical Supplies,2751,661.36,2024-11-10,2024-11-13,DHL,Road,Yes
+SHP-40782,2025-10-08,Nordic Supply Group,Food Ingredients,3026,5223.92,2025-10-09,2025-10-10,Local,Air,Yes
+SHP-40783,2025-01-31,Reliable Metals Corp,Machinery,3327,40760.72,2025-02-01,2025-02-05,UPS,Road,Yes
+SHP-40784,2025-08-28,Nordic Supply Group,Packaging,2277,4804.1,2025-08-31,2025-09-10,Local,Road,No
+SHP-40785,2025-10-03,Global Parts Inc,Office Supplies,544,581.21,2025-10-05,2025-10-11,Local,Road,Yes
+SHP-40786,2025-02-17,Eastern Components,Office Supplies,629,2134.34,2025-02-19,2025-04-05,Local,Sea,No
+SHP-40787,2024-11-10,Premier Raw Materials,Packaging,3240,223.76,2024-11-11,2024-11-17,UPS,Road,Yes
+SHP-40788,2025-09-17,Eastern Components,Textiles,3744,776.77,2025-09-20,2025-10-05,DHL,Sea,Yes
+SHP-40789,2025-05-13,Global Parts Inc,Raw Materials,3424,403.92,2025-05-14,2025-06-17,Local,Sea,No
+SHP-40790,2025-09-19,Valley Fabrication,Chemicals,328,3539.56,2025-09-20,2025-09-26,Local,Road,Yes
+SHP-40791,2025-11-07,Continental Distributors,Chemicals,3137,7322.43,2025-11-09,2025-11-12,FedEx,Road,Yes
+SHP-40792,2025-07-24,Pinnacle Materials,Raw Materials,3456,12602.68,2025-07-26,2025-08-04,UPS,Road,No
+SHP-40793,2024-09-12,Harbor Trading Co,Machinery,4589,8950.33,2024-09-13,2024-09-20,UPS,Rail,Yes
+SHP-40794,2024-03-11,Summit Electronics,Machinery,3886,35467.81,2024-03-13,2024-03-17,DHL,Air,Yes
+SHP-40795,2024-12-08,Pinnacle Materials,Office Supplies,4093,1358.34,2024-12-11,2025-01-08,Local,Sea,Yes
+SHP-40796,2024-07-09,Eastern Components,Medical Supplies,579,7698.92,2024-07-11,2024-07-13,UPS,Road,Yes
+SHP-40797,2025-12-01,Premier Raw Materials,Office Supplies,1213,1634.02,2025-12-02,2026-01-13,Local,Sea,No
+SHP-40798,2024-04-27,Continental Distributors,Chemicals,2304,2812.6,2024-04-30,2024-05-15,FedEx,Rail,No
+SHP-40799,2024-06-30,Valley Fabrication,Office Supplies,4775,2234.12,2024-07-02,2024-07-06,UPS,Road,Yes
+SHP-40800,2024-04-06,Premier Raw Materials,Chemicals,745,11540.41,2024-04-07,2024-04-12,FedEx,Air,Yes
+SHP-40801,2025-11-10,Premier Raw Materials,Food Ingredients,1152,5686.53,2025-11-12,2025-11-17,FedEx,Air,Yes
+SHP-40802,2025-05-11,Premier Raw Materials,Raw Materials,3611,2998.02,2025-05-14,2025-06-12,FedEx,Sea,Yes
+SHP-40803,2024-07-20,Valley Fabrication,Food Ingredients,3669,2862.75,2024-07-22,2024-07-24,Local,Road,Yes
+SHP-40804,2025-06-19,Valley Fabrication,Food Ingredients,1562,1859.17,2025-06-20,2025-06-22,DHL,Air,Yes
+SHP-40805,2024-09-14,Pinnacle Materials,Office Supplies,357,1683.96,2024-09-15,2024-09-20,UPS,Rail,Yes
+SHP-40806,2025-06-10,Valley Fabrication,Raw Materials,1865,6593.72,2025-06-12,2025-06-18,Local,Road,Yes
+SHP-40807,2025-03-05,Southern Logistics,Automotive Parts,121,7135.31,2025-03-06,2025-03-08,FedEx,Air,Yes
+SHP-40808,2025-08-09,Pinnacle Materials,Machinery,1575,2595.67,2025-08-12,2025-08-17,FedEx,Road,Yes
+SHP-40809,2025-03-28,Atlas Manufacturing,Automotive Parts,1247,16047.22,2025-03-30,2025-04-16,Local,Sea,Yes
+SHP-40810,2024-12-27,Eastern Components,Raw Materials,4716,9181.96,2024-12-29,2024-12-31,UPS,Road,Yes
+SHP-40811,2024-01-08,Eastern Components,Food Ingredients,204,4480.76,2024-01-11,2024-01-18,Local,Road,Yes
+SHP-40812,2025-02-23,Frontier Chemical Supply,Medical Supplies,3415,8254.85,2025-02-24,2025-02-27,DHL,Road,Yes
+SHP-40813,2024-10-20,Valley Fabrication,Food Ingredients,3819,4019.22,2024-10-22,2024-10-26,DHL,Road,Yes
+SHP-40814,2025-06-12,Pacific Supply Co,Medical Supplies,3583,9676.94,2025-06-13,2025-06-15,DHL,Road,Yes
+SHP-40815,2024-03-03,Southern Logistics,Raw Materials,4700,11628.85,2024-03-04,2024-03-14,FedEx,Road,No
+SHP-40816,2025-09-22,Nordic Supply Group,Medical Supplies,3115,4520.8,2025-09-23,2025-10-08,FedEx,Rail,No
+SHP-40817,2024-05-26,Frontier Chemical Supply,Packaging,2313,152.34,2024-05-27,2024-06-02,Local,Road,Yes
+SHP-40818,2025-04-25,Eastern Components,Office Supplies,1314,1082.73,2025-04-28,2025-05-05,Local,Road,Yes
+SHP-40819,2024-02-29,Premier Raw Materials,Office Supplies,2697,512.62,2024-03-01,2024-03-10,UPS,Road,No
+SHP-40820,2024-06-24,Pinnacle Materials,Textiles,3717,3348.56,2024-06-27,2024-07-06,Local,Rail,Yes
+SHP-40821,2024-01-19,Continental Distributors,Textiles,1559,4620.35,2024-01-21,2024-02-03,UPS,Rail,No
+SHP-40822,2025-11-09,Nordic Supply Group,Electronics,3810,18670.56,2025-11-11,2025-11-15,UPS,Road,Yes
+SHP-40823,2024-05-29,Nordic Supply Group,Packaging,486,4044.22,2024-05-31,2024-06-03,FedEx,Air,Yes
+SHP-40824,2025-03-27,Reliable Metals Corp,Medical Supplies,2729,14361.86,2025-03-29,2025-04-04,FedEx,Road,Yes
+SHP-40825,2025-11-16,Southern Logistics,Automotive Parts,3474,15646.39,2025-11-19,2025-11-21,FedEx,Road,Yes
+SHP-40826,2025-05-25,Frontier Chemical Supply,Electronics,3170,17090.17,2025-05-28,2025-06-03,FedEx,Road,Yes
+SHP-40827,2024-11-06,Harbor Trading Co,Medical Supplies,1946,6325.57,2024-11-07,2024-11-14,DHL,Road,Yes
+SHP-40828,2025-08-29,Midwest Industrial,Chemicals,4029,3497.57,2025-08-30,2025-09-13,FedEx,Sea,Yes
+SHP-40829,2024-12-30,Eastern Components,Automotive Parts,296,12128.37,2024-12-31,2025-01-14,DHL,Rail,No
+SHP-40830,2025-08-12,Pacific Supply Co,Chemicals,1064,10469.19,2025-08-15,2025-08-19,UPS,Road,Yes
+SHP-40831,2025-01-26,Frontier Chemical Supply,Automotive Parts,2554,2646.35,2025-01-27,2025-01-29,UPS,Road,Yes
+SHP-40832,2024-01-11,Atlas Manufacturing,Chemicals,1267,7087.42,2024-01-14,2024-01-23,FedEx,Road,No
+SHP-40833,2024-09-14,Summit Electronics,Raw Materials,2387,13667.59,2024-09-15,2024-09-25,Local,Road,No
+SHP-40834,2025-09-19,Harbor Trading Co,Medical Supplies,2567,6165.61,2025-09-21,2025-09-28,UPS,Rail,Yes
+SHP-40835,2024-09-16,Pacific Supply Co,Raw Materials,544,2499.96,2024-09-19,2024-09-26,DHL,Road,Yes
+SHP-40836,2025-10-21,Harbor Trading Co,Packaging,862,1144.2,2025-10-22,2025-11-01,UPS,Road,No
+SHP-40837,2025-01-06,Reliable Metals Corp,Packaging,4919,1304.12,2025-01-09,2025-01-11,FedEx,Air,Yes
+SHP-40838,2024-12-21,Harbor Trading Co,Raw Materials,1727,3764.09,2024-12-23,2025-01-06,UPS,Rail,No
+SHP-40839,2024-05-16,Premier Raw Materials,Packaging,13,2071.55,2024-05-18,2024-05-26,UPS,Road,Yes
+SHP-40840,2024-09-06,Nordic Supply Group,Electronics,4162,966.67,2024-09-09,2024-09-12,FedEx,Road,Yes
+SHP-40841,2024-02-01,Reliable Metals Corp,Electronics,3639,19162.86,2024-02-02,2024-02-23,UPS,Sea,Yes
+SHP-40842,2024-05-18,Premier Raw Materials,Textiles,1374,3361.28,2024-05-19,2024-06-02,DHL,Sea,Yes
+SHP-40843,2025-12-07,Pacific Supply Co,Food Ingredients,2008,3944.05,2025-12-09,2025-12-19,Local,Road,No
+SHP-40844,2025-03-05,Valley Fabrication,Machinery,4402,38454.18,2025-03-08,2025-03-09,Local,Air,Yes
+SHP-40845,2024-07-09,Reliable Metals Corp,Office Supplies,1455,2700.03,2024-07-12,2024-07-14,UPS,Road,Yes
+SHP-40846,2025-01-10,Southern Logistics,Packaging,1113,4144.37,2025-01-13,2025-01-18,FedEx,Air,Yes
+SHP-40847,2025-05-29,Reliable Metals Corp,Textiles,818,2419.7,2025-06-01,2025-06-02,FedEx,Air,Yes
+SHP-40848,2024-07-15,Pacific Supply Co,Raw Materials,385,9038.15,2024-07-18,2024-07-21,DHL,Road,Yes
+SHP-40849,2025-03-01,Pacific Supply Co,Packaging,3740,619.71,2025-03-03,2025-03-13,FedEx,Road,No
+SHP-40850,2024-12-08,Pacific Supply Co,Machinery,3495,48312.22,2024-12-09,2024-12-13,FedEx,Road,Yes
+SHP-40851,2024-03-23,Valley Fabrication,Office Supplies,3966,206.02,2024-03-25,2024-04-08,FedEx,Rail,No
+SHP-40852,2024-01-16,Reliable Metals Corp,Office Supplies,151,2982.59,2024-01-18,2024-01-30,FedEx,Rail,Yes
+SHP-40853,2025-04-23,Pinnacle Materials,Textiles,1491,3732.42,2025-04-26,2025-06-07,Local,Sea,No
+SHP-40854,2024-11-07,Nordic Supply Group,Machinery,4757,41404.39,2024-11-08,2024-11-18,UPS,Rail,Yes
+SHP-40855,2025-03-09,Southern Logistics,Electronics,784,10654.18,2025-03-10,2025-03-14,UPS,Air,Yes
+SHP-40856,2024-05-11,Eastern Components,Textiles,4100,4846.45,2024-05-12,2024-05-26,Local,Sea,Yes
+SHP-40857,2024-12-14,Atlas Manufacturing,Electronics,2637,4011.06,2024-12-17,2025-01-24,UPS,Sea,No
+SHP-40858,2025-11-10,Reliable Metals Corp,Textiles,2631,6926.93,2025-11-12,2025-11-17,UPS,Road,Yes
+SHP-40859,2025-11-10,Frontier Chemical Supply,Office Supplies,391,654.63,2025-11-11,2025-11-13,Local,Road,Yes
+SHP-40860,2024-03-03,Midwest Industrial,Raw Materials,3211,14234.16,2024-03-04,2024-03-31,Local,Sea,Yes
+SHP-40861,2025-01-18,Frontier Chemical Supply,Chemicals,3312,1973.17,2025-01-19,2025-01-25,DHL,Road,Yes
+SHP-40862,2024-04-08,Harbor Trading Co,Machinery,123,47400.29,2024-04-11,2024-04-16,UPS,Road,Yes
+SHP-40863,2024-09-27,Reliable Metals Corp,Electronics,1568,9671.22,2024-09-28,2024-11-08,FedEx,Sea,No
+SHP-40864,2025-08-21,Pacific Supply Co,Office Supplies,4291,265.45,2025-08-24,2025-08-25,FedEx,Air,Yes
+SHP-40865,2024-05-10,Reliable Metals Corp,Machinery,1817,28189.89,2024-05-13,2024-05-22,DHL,Road,No
+SHP-40866,2025-08-12,Pacific Supply Co,Automotive Parts,307,7864.53,2025-08-14,2025-08-20,DHL,Road,Yes
+SHP-40867,2025-11-19,Pinnacle Materials,Electronics,2860,1114.39,2025-11-22,2025-11-24,UPS,Road,Yes
+SHP-40868,2024-12-11,Frontier Chemical Supply,Machinery,592,17148.27,2024-12-12,2024-12-24,FedEx,Rail,Yes
+SHP-40869,2025-11-10,Pinnacle Materials,Automotive Parts,4499,7058.79,2025-11-13,2025-11-18,UPS,Air,Yes
+SHP-40870,2024-03-30,Frontier Chemical Supply,Medical Supplies,3482,8226.92,2024-04-02,2024-04-26,UPS,Sea,Yes
+SHP-40871,2024-05-23,Eastern Components,Raw Materials,2763,1843.3,2024-05-25,2024-06-04,FedEx,Road,No
+SHP-40872,2024-07-07,Summit Electronics,Electronics,2057,23975.55,2024-07-08,2024-07-12,UPS,Road,Yes
+SHP-40873,2024-05-01,Frontier Chemical Supply,Chemicals,3960,6948.06,2024-05-04,2024-05-20,Local,Sea,Yes
+SHP-40874,2025-05-11,Eastern Components,Electronics,4242,24326.58,2025-05-12,2025-06-14,FedEx,Sea,No
+SHP-40875,2025-06-05,Continental Distributors,Chemicals,984,5469.77,2025-06-08,2025-06-12,UPS,Road,Yes
+SHP-40876,2024-02-05,Nordic Supply Group,Electronics,1123,12200.38,2024-02-07,2024-02-20,UPS,Rail,No
+SHP-40877,2025-01-16,Harbor Trading Co,Office Supplies,1127,1260.0,2025-01-18,2025-01-22,UPS,Air,Yes
+SHP-40878,2024-11-28,Global Parts Inc,Medical Supplies,2288,7490.09,2024-11-30,2024-12-05,DHL,Air,Yes
+SHP-40879,2024-02-15,Pacific Supply Co,Food Ingredients,3042,5314.23,2024-02-16,2024-02-20,DHL,Air,Yes
+SHP-40880,2024-05-05,Midwest Industrial,Medical Supplies,787,7720.59,2024-05-08,2024-06-04,FedEx,Sea,Yes
+SHP-40881,2024-03-06,Frontier Chemical Supply,Raw Materials,4179,3502.98,2024-03-07,2024-03-08,FedEx,Air,Yes
+SHP-40882,2025-04-16,Pinnacle Materials,Electronics,2082,24346.25,2025-04-18,2025-05-14,FedEx,Sea,Yes
+SHP-40883,2024-02-19,Frontier Chemical Supply,Automotive Parts,1768,18025.81,2024-02-21,2024-03-01,UPS,Rail,Yes
+SHP-40884,2025-01-25,Atlas Manufacturing,Textiles,3342,6754.57,2025-01-27,2025-01-29,Local,Road,Yes
+SHP-40885,2025-12-08,Global Parts Inc,Packaging,3483,3984.35,2025-12-09,2025-12-12,Local,Road,Yes
+SHP-40886,2025-03-15,Harbor Trading Co,Medical Supplies,2685,14214.77,2025-03-17,2025-03-25,FedEx,Rail,Yes
+SHP-40887,2025-01-31,Pinnacle Materials,Packaging,360,4029.4,2025-02-01,2025-02-06,DHL,Road,Yes
+SHP-40888,2024-11-03,Eastern Components,Automotive Parts,4146,1552.03,2024-11-06,2024-11-18,FedEx,Rail,Yes
+SHP-40889,2025-12-10,Reliable Metals Corp,Automotive Parts,2780,10704.14,2025-12-11,2025-12-15,UPS,Air,Yes
+SHP-40890,2024-08-07,Pacific Supply Co,Machinery,317,42990.75,2024-08-08,2024-08-11,UPS,Road,Yes
+SHP-40891,2025-10-01,Midwest Industrial,Textiles,3136,3373.13,2025-10-02,2025-10-04,UPS,Road,Yes
+SHP-40892,2025-01-04,Harbor Trading Co,Automotive Parts,1111,10211.37,2025-01-06,2025-01-08,DHL,Road,Yes
+SHP-40893,2024-11-15,Nordic Supply Group,Food Ingredients,3444,5295.6,2024-11-18,2024-11-28,Local,Road,No
+SHP-40894,2024-02-22,Summit Electronics,Office Supplies,2451,2602.69,2024-02-23,2024-02-24,FedEx,Air,Yes
+SHP-40895,2024-03-21,Eastern Components,Textiles,1205,7377.65,2024-03-23,2024-03-30,DHL,Road,Yes
+SHP-40896,2025-12-03,Eastern Components,Food Ingredients,1893,5917.19,2025-12-06,2025-12-09,FedEx,Road,Yes
+SHP-40897,2024-12-17,Valley Fabrication,Textiles,4606,5987.19,2024-12-20,2024-12-21,DHL,Air,Yes
+SHP-40898,2025-01-15,Eastern Components,Packaging,3632,2465.19,2025-01-16,2025-01-19,Local,Air,Yes
+SHP-40899,2024-10-21,Frontier Chemical Supply,Chemicals,1475,2713.88,2024-10-23,2024-10-25,UPS,Air,Yes
+SHP-40900,2025-05-20,Harbor Trading Co,Electronics,2039,4083.77,2025-05-23,2025-05-30,UPS,Road,Yes
+SHP-40901,2024-04-16,Reliable Metals Corp,Chemicals,3295,2297.18,2024-04-17,2024-04-20,FedEx,Road,Yes
+SHP-40902,2025-09-17,Harbor Trading Co,Chemicals,4190,4634.26,2025-09-18,2025-09-22,UPS,Road,Yes
+SHP-40903,2024-01-11,Valley Fabrication,Automotive Parts,3958,18069.96,2024-01-13,2024-01-17,FedEx,Air,Yes
+SHP-40904,2024-02-06,Reliable Metals Corp,Electronics,3420,7136.15,2024-02-09,2024-02-10,FedEx,Air,Yes
+SHP-40905,2024-07-06,Nordic Supply Group,Office Supplies,4976,2578.7,2024-07-09,2024-07-12,DHL,Air,Yes
+SHP-40906,2024-02-25,Valley Fabrication,Medical Supplies,4543,2005.88,2024-02-28,2024-03-26,UPS,Sea,Yes
+SHP-40907,2024-06-01,Midwest Industrial,Food Ingredients,3219,5425.74,2024-06-03,2024-06-09,FedEx,Road,Yes
+SHP-40908,2025-03-14,Pacific Supply Co,Office Supplies,3775,1366.41,2025-03-15,2025-04-02,Local,Sea,Yes
+SHP-40909,2025-12-10,Midwest Industrial,Electronics,1205,10112.58,2025-12-11,2025-12-14,UPS,Road,Yes
+SHP-40910,2025-05-26,Reliable Metals Corp,Raw Materials,3879,13727.27,2025-05-27,2025-06-01,DHL,Road,Yes
+SHP-40911,2025-06-06,Southern Logistics,Raw Materials,1285,3489.49,2025-06-09,2025-06-10,FedEx,Air,Yes
+SHP-40912,2025-07-15,Pinnacle Materials,Food Ingredients,4233,5914.11,2025-07-17,2025-07-27,Local,Rail,Yes
+SHP-40913,2024-08-10,Reliable Metals Corp,Electronics,2128,22172.65,2024-08-12,2024-08-15,DHL,Road,Yes
+SHP-40914,2024-01-30,Premier Raw Materials,Raw Materials,3287,3916.64,2024-02-01,2024-02-16,DHL,Rail,No
+SHP-40915,2025-04-02,Nordic Supply Group,Machinery,570,14673.28,2025-04-04,2025-04-14,DHL,Road,No
+SHP-40916,2024-11-22,Pacific Supply Co,Machinery,3074,27387.99,2024-11-25,2024-12-02,DHL,Rail,Yes
+SHP-40917,2024-04-05,Continental Distributors,Machinery,3195,36199.08,2024-04-06,2024-05-20,FedEx,Sea,No
+SHP-40918,2024-04-26,Valley Fabrication,Chemicals,4678,3284.55,2024-04-29,2024-05-02,DHL,Road,Yes
+SHP-40919,2025-10-13,Atlas Manufacturing,Raw Materials,1546,14720.58,2025-10-14,2025-10-19,DHL,Road,Yes
+SHP-40920,2025-09-29,Midwest Industrial,Food Ingredients,150,2369.55,2025-09-30,2025-10-04,FedEx,Road,Yes
+SHP-40921,2024-11-23,Premier Raw Materials,Automotive Parts,1248,8812.83,2024-11-26,2024-12-02,DHL,Road,Yes
+SHP-40922,2024-01-16,Eastern Components,Food Ingredients,3084,1283.26,2024-01-19,2024-02-28,UPS,Sea,No
+SHP-40923,2025-07-31,Frontier Chemical Supply,Chemicals,1178,6328.74,2025-08-01,2025-08-02,UPS,Air,Yes
+SHP-40924,2024-10-19,Midwest Industrial,Packaging,2662,4685.43,2024-10-22,2024-10-23,FedEx,Air,Yes
+SHP-40925,2025-10-23,Pinnacle Materials,Machinery,1753,2151.08,2025-10-25,2025-10-26,FedEx,Air,Yes
+SHP-40926,2024-12-28,Eastern Components,Machinery,1112,14060.32,2024-12-29,2024-12-31,FedEx,Road,Yes
+SHP-40927,2024-01-05,Valley Fabrication,Chemicals,4364,2894.65,2024-01-06,2024-01-10,UPS,Air,Yes
+SHP-40928,2025-11-09,Premier Raw Materials,Machinery,4318,11290.26,2025-11-10,2025-11-15,Local,Road,Yes
+SHP-40929,2025-09-14,Continental Distributors,Food Ingredients,89,1039.71,2025-09-17,2025-10-02,FedEx,Sea,Yes
+SHP-40930,2024-05-27,Global Parts Inc,Textiles,704,4856.03,2024-05-28,2024-07-03,Local,Sea,No
+SHP-40931,2024-06-21,Global Parts Inc,Electronics,1990,5859.8,2024-06-24,2024-08-02,DHL,Sea,No
+SHP-40932,2024-04-10,Midwest Industrial,Automotive Parts,953,16619.61,2024-04-12,2024-04-27,FedEx,Rail,No
+SHP-40933,2024-11-26,Southern Logistics,Textiles,907,1497.25,2024-11-27,2024-11-29,DHL,Road,Yes
+SHP-40934,2024-09-28,Eastern Components,Office Supplies,3487,1412.97,2024-09-30,2024-10-05,DHL,Road,Yes
+SHP-40935,2024-11-05,Eastern Components,Packaging,201,4273.79,2024-11-08,2024-11-15,Local,Rail,Yes
+SHP-40936,2025-07-27,Pinnacle Materials,Automotive Parts,2139,5143.92,2025-07-28,2025-08-05,FedEx,Road,Yes
+SHP-40937,2025-03-12,Harbor Trading Co,Office Supplies,1110,1637.03,2025-03-15,2025-03-22,UPS,Road,Yes
+SHP-40938,2024-05-22,Midwest Industrial,Chemicals,2309,7735.94,2024-05-23,2024-05-28,UPS,Road,Yes
+SHP-40939,2024-02-08,Nordic Supply Group,Office Supplies,2087,2155.6,2024-02-10,2024-02-11,UPS,Air,Yes
+SHP-40940,2025-06-05,Global Parts Inc,Automotive Parts,4541,10232.75,2025-06-08,2025-06-18,DHL,Road,No
+SHP-40941,2025-04-26,Harbor Trading Co,Medical Supplies,2944,8384.14,2025-04-27,2025-05-02,FedEx,Air,Yes
+SHP-40942,2024-09-17,Pinnacle Materials,Electronics,2731,14339.92,2024-09-19,2024-09-26,Local,Road,Yes
+SHP-40943,2024-03-20,Reliable Metals Corp,Electronics,3943,3228.8,2024-03-22,2024-03-27,DHL,Rail,Yes
+SHP-40944,2024-09-07,Reliable Metals Corp,Raw Materials,3850,4902.74,2024-09-08,2024-09-15,FedEx,Road,Yes
+SHP-40945,2024-08-27,Harbor Trading Co,Food Ingredients,217,2333.4,2024-08-28,2024-08-31,DHL,Air,Yes
+SHP-40946,2025-05-29,Reliable Metals Corp,Medical Supplies,4671,2079.58,2025-05-30,2025-06-03,Local,Air,Yes
+SHP-40947,2025-03-22,Atlas Manufacturing,Automotive Parts,4605,3073.34,2025-03-25,2025-04-26,DHL,Sea,No
+SHP-40948,2025-06-29,Global Parts Inc,Food Ingredients,3560,1366.4,2025-07-01,2025-07-04,UPS,Road,Yes
+SHP-40949,2024-02-19,Harbor Trading Co,Machinery,1668,19527.83,2024-02-21,2024-03-07,DHL,Rail,No
+SHP-40950,2024-07-06,Frontier Chemical Supply,Chemicals,428,7131.18,2024-07-09,2024-07-11,DHL,Road,Yes
+SHP-40951,2025-09-30,Midwest Industrial,Raw Materials,2698,9175.95,2025-10-02,2025-10-05,FedEx,Road,Yes
+SHP-40952,2025-04-19,Pinnacle Materials,Medical Supplies,76,8606.49,2025-04-22,2025-05-12,FedEx,Sea,Yes
+SHP-40953,2025-11-22,Premier Raw Materials,Automotive Parts,2017,13086.19,2025-11-24,2025-11-28,FedEx,Air,Yes
+SHP-40954,2024-01-09,Midwest Industrial,Machinery,1649,21562.74,2024-01-10,2024-01-22,DHL,Rail,Yes
+SHP-40955,2025-09-07,Eastern Components,Raw Materials,2745,13433.3,2025-09-09,2025-09-17,UPS,Road,Yes
+SHP-40956,2025-10-22,Pacific Supply Co,Automotive Parts,4763,8480.1,2025-10-23,2025-10-27,FedEx,Road,Yes
+SHP-40957,2025-09-20,Global Parts Inc,Chemicals,2186,2950.78,2025-09-23,2025-10-10,UPS,Sea,Yes
+SHP-40958,2024-06-25,Atlas Manufacturing,Chemicals,4222,11186.09,2024-06-27,2024-07-07,DHL,Road,No
+SHP-40959,2024-05-25,Global Parts Inc,Machinery,2479,45418.36,2024-05-28,2024-06-06,DHL,Rail,Yes
+SHP-40960,2024-08-01,Harbor Trading Co,Automotive Parts,53,18051.97,2024-08-02,2024-08-31,DHL,Sea,Yes
+SHP-40961,2024-10-18,Nordic Supply Group,Food Ingredients,1695,1360.76,2024-10-20,2024-11-15,UPS,Sea,Yes
+SHP-40962,2024-07-06,Midwest Industrial,Electronics,974,1079.51,2024-07-09,2024-08-08,FedEx,Sea,Yes
+SHP-40963,2024-03-02,Global Parts Inc,Packaging,4776,4866.3,2024-03-05,2024-03-10,UPS,Air,Yes
+SHP-40964,2025-06-06,Summit Electronics,Textiles,2522,506.97,2025-06-09,2025-07-05,FedEx,Sea,Yes
+SHP-40965,2025-10-28,Midwest Industrial,Machinery,2314,37333.01,2025-10-30,2025-11-02,DHL,Air,Yes
+SHP-40966,2025-08-05,Global Parts Inc,Machinery,3582,14343.22,2025-08-07,2025-09-15,UPS,Sea,No
+SHP-40967,2025-03-14,Nordic Supply Group,Office Supplies,4077,2093.51,2025-03-17,2025-03-22,Local,Rail,Yes
+SHP-40968,2024-03-26,Valley Fabrication,Electronics,2787,23079.78,2024-03-29,2024-04-08,UPS,Road,No
+SHP-40969,2024-12-22,Premier Raw Materials,Automotive Parts,3395,15881.84,2024-12-23,2025-01-18,FedEx,Sea,Yes
+SHP-40970,2025-02-08,Frontier Chemical Supply,Packaging,1399,1296.52,2025-02-09,2025-02-12,DHL,Air,Yes
+SHP-40971,2024-12-20,Eastern Components,Machinery,3206,23388.05,2024-12-23,2025-01-19,Local,Sea,Yes
+SHP-40972,2025-05-20,Summit Electronics,Automotive Parts,2543,10719.55,2025-05-23,2025-05-28,FedEx,Rail,Yes
+SHP-40973,2025-10-19,Pacific Supply Co,Textiles,503,1059.2,2025-10-21,2025-10-28,FedEx,Road,Yes
+SHP-40974,2024-12-18,Harbor Trading Co,Raw Materials,762,2029.1,2024-12-21,2024-12-29,Local,Road,Yes
+SHP-40975,2025-02-25,Global Parts Inc,Electronics,2958,12713.39,2025-02-28,2025-03-11,UPS,Rail,Yes
+SHP-40976,2024-07-01,Midwest Industrial,Automotive Parts,956,3140.48,2024-07-03,2024-07-06,DHL,Air,Yes
+SHP-40977,2025-07-17,Midwest Industrial,Medical Supplies,219,11430.83,2025-07-18,2025-07-19,FedEx,Air,Yes
+SHP-40978,2025-10-15,Midwest Industrial,Machinery,126,20374.29,2025-10-18,2025-10-22,FedEx,Road,Yes
+SHP-40979,2025-12-21,Premier Raw Materials,Chemicals,2902,9845.99,2025-12-24,2025-12-27,FedEx,Road,Yes
+SHP-40980,2025-07-06,Nordic Supply Group,Automotive Parts,3473,12982.27,2025-07-07,2025-07-27,UPS,Sea,Yes
+SHP-40981,2024-12-12,Midwest Industrial,Textiles,332,7340.08,2024-12-15,2024-12-30,UPS,Rail,No
+SHP-40982,2025-01-02,Nordic Supply Group,Textiles,2163,3877.86,2025-01-05,2025-01-27,Local,Sea,Yes
+SHP-40983,2024-03-20,Pacific Supply Co,Packaging,3186,4867.95,2024-03-22,2024-03-31,UPS,Rail,Yes
+SHP-40984,2024-11-15,Midwest Industrial,Raw Materials,2608,5387.83,2024-11-18,2024-11-23,UPS,Road,Yes
+SHP-40985,2025-01-17,Atlas Manufacturing,Medical Supplies,718,3771.12,2025-01-18,2025-01-28,FedEx,Road,No
+SHP-40986,2025-10-10,Pinnacle Materials,Medical Supplies,531,14002.89,2025-10-11,2025-10-14,DHL,Road,Yes
+SHP-40987,2025-09-09,Global Parts Inc,Chemicals,3357,9811.31,2025-09-10,2025-09-19,FedEx,Road,No
+SHP-40988,2025-12-18,Frontier Chemical Supply,Medical Supplies,1274,1321.48,2025-12-21,2025-12-22,FedEx,Air,Yes
+SHP-40989,2024-12-31,Pacific Supply Co,Food Ingredients,1592,4716.29,2025-01-01,2025-01-05,UPS,Road,Yes
+SHP-40990,2024-03-10,Nordic Supply Group,Automotive Parts,11,18709.01,2024-03-11,2024-04-15,DHL,Sea,No
+SHP-40991,2025-06-09,Reliable Metals Corp,Machinery,476,37365.01,2025-06-12,2025-06-15,UPS,Road,Yes
+SHP-40992,2025-05-22,Summit Electronics,Automotive Parts,750,12931.1,2025-05-23,2025-05-30,DHL,Road,Yes
+SHP-40993,2025-06-27,Midwest Industrial,Food Ingredients,2035,651.54,2025-06-30,2025-07-07,UPS,Road,Yes
+SHP-40994,2024-08-01,Eastern Components,Electronics,245,13082.95,2024-08-03,2024-08-08,FedEx,Rail,Yes
+SHP-40995,2025-06-17,Eastern Components,Textiles,4983,6187.11,2025-06-19,2025-06-22,DHL,Air,Yes
+SHP-40996,2025-04-27,Nordic Supply Group,Food Ingredients,1404,606.85,2025-04-29,2025-05-12,UPS,Rail,No
+SHP-40997,2024-09-13,Global Parts Inc,Machinery,2903,15781.34,2024-09-14,2024-09-24,FedEx,Road,No
+SHP-40998,2025-06-12,Premier Raw Materials,Medical Supplies,4265,13505.4,2025-06-15,2025-06-20,UPS,Rail,Yes
+SHP-40999,2024-03-23,Harbor Trading Co,Office Supplies,4235,2373.41,2024-03-26,2024-03-27,DHL,Air,Yes
+SHP-41000,2024-07-17,Valley Fabrication,Raw Materials,655,4379.69,2024-07-20,2024-07-21,FedEx,Air,Yes

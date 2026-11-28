@@ -1,0 +1,13 @@
+{
+  "name": "supply-chain-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard Supply Chain di Google Sheets, dibangun dengan Apps Script (deploy via clasp).",
+  "scripts": {
+    "test": "node test/run.js",
+    "push": "clasp push -f"
+  },
+  "devDependencies": {
+    "@types/google-apps-script": "^1.0.0"
+  }
+}
